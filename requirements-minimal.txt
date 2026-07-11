@@ -1,0 +1,12 @@
+# Minimal requirements for basic PINN functionality
+numpy>=1.21.0
+scipy>=1.7.0
+pandas>=1.3.0
+matplotlib>=3.5.0
+torch>=1.12.0
+lightning>=1.8.0
+flask>=2.2.0
+fastapi>=0.95.0
+uvicorn[standard]>=0.20.0
+pydantic>=1.10.0
+tqdm>=4.64.0 

@@ -1,0 +1,6298 @@
+{
+  "metadata": {
+    "turbulence_model": "laminar",
+    "num_cases": 522,
+    "parameter_ranges": {
+      "L": [
+        0.5,
+        2.0
+      ],
+      "D_base": [
+        0.1,
+        0.4
+      ],
+      "D_tip": [
+        0.02,
+        0.1
+      ],
+      "U_inlet": [
+        0.001,
+        0.1
+      ],
+      "nu": [
+        1e-06,
+        2e-05
+      ],
+      "Re": [
+        0.005,
+        40.00000000000001
+      ]
+    }
+  },
+  "cases": [
+    {
+      "case_name": "laminar_L1.500_Db0.400_Dt0.100_U0.050_nu5.0e-06",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.4,
+        "D_tip": 0.1,
+        "U_inlet": 0.05,
+        "nu": 5e-06,
+        "Re": 4.0
+      },
+      "data_file": "laminar_L1.500_Db0.400_Dt0.100_U0.050_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.300_Dt0.047_U0.050_nu1.0e-06",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.04666666666666667,
+        "U_inlet": 0.05,
+        "nu": 1e-06,
+        "Re": 15.000000000000004
+      },
+      "data_file": "laminar_L2.000_Db0.300_Dt0.047_U0.050_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.100_Dt0.100_U0.001_nu1.0e-05",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.1,
+        "D_tip": 0.1,
+        "U_inlet": 0.001,
+        "nu": 1e-05,
+        "Re": 0.01
+      },
+      "data_file": "laminar_L2.000_Db0.100_Dt0.100_U0.001_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.400_Dt0.100_U0.050_nu2.0e-05",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.4,
+        "D_tip": 0.1,
+        "U_inlet": 0.05,
+        "nu": 2e-05,
+        "Re": 1.0
+      },
+      "data_file": "laminar_L1.000_Db0.400_Dt0.100_U0.050_nu2.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.300_Dt0.100_U0.100_nu1.0e-05",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.1,
+        "U_inlet": 0.1,
+        "nu": 1e-05,
+        "Re": 3.0
+      },
+      "data_file": "laminar_L1.500_Db0.300_Dt0.100_U0.100_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.100_Dt0.073_U0.010_nu1.0e-06",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.1,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.01,
+        "nu": 1e-06,
+        "Re": 1.0000000000000002
+      },
+      "data_file": "laminar_L2.000_Db0.100_Dt0.073_U0.010_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.200_Dt0.100_U0.001_nu5.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.2,
+        "D_tip": 0.1,
+        "U_inlet": 0.001,
+        "nu": 5e-06,
+        "Re": 0.04
+      },
+      "data_file": "laminar_L0.500_Db0.200_Dt0.100_U0.001_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.400_Dt0.020_U0.010_nu1.0e-06",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.4,
+        "D_tip": 0.02,
+        "U_inlet": 0.01,
+        "nu": 1e-06,
+        "Re": 4.000000000000001
+      },
+      "data_file": "laminar_L1.500_Db0.400_Dt0.020_U0.010_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.100_Dt0.073_U0.100_nu1.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.1,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.1,
+        "nu": 1e-06,
+        "Re": 10.000000000000002
+      },
+      "data_file": "laminar_L0.500_Db0.100_Dt0.073_U0.100_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.400_Dt0.073_U0.010_nu5.0e-06",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.4,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.01,
+        "nu": 5e-06,
+        "Re": 0.8
+      },
+      "data_file": "laminar_L1.000_Db0.400_Dt0.073_U0.010_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.200_Dt0.073_U0.050_nu5.0e-06",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.2,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.05,
+        "nu": 5e-06,
+        "Re": 2.0
+      },
+      "data_file": "laminar_L2.000_Db0.200_Dt0.073_U0.050_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.300_Dt0.073_U0.010_nu1.0e-06",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.01,
+        "nu": 1e-06,
+        "Re": 3.0000000000000004
+      },
+      "data_file": "laminar_L1.000_Db0.300_Dt0.073_U0.010_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.300_Dt0.100_U0.050_nu1.0e-06",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.1,
+        "U_inlet": 0.05,
+        "nu": 1e-06,
+        "Re": 15.000000000000004
+      },
+      "data_file": "laminar_L1.500_Db0.300_Dt0.100_U0.050_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.300_Dt0.100_U0.001_nu1.0e-05",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.1,
+        "U_inlet": 0.001,
+        "nu": 1e-05,
+        "Re": 0.030000000000000002
+      },
+      "data_file": "laminar_L1.000_Db0.300_Dt0.100_U0.001_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.100_Dt0.047_U0.050_nu1.0e-06",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.1,
+        "D_tip": 0.04666666666666667,
+        "U_inlet": 0.05,
+        "nu": 1e-06,
+        "Re": 5.000000000000001
+      },
+      "data_file": "laminar_L1.000_Db0.100_Dt0.047_U0.050_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.100_Dt0.073_U0.050_nu1.0e-05",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.1,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.05,
+        "nu": 1e-05,
+        "Re": 0.5
+      },
+      "data_file": "laminar_L0.500_Db0.100_Dt0.073_U0.050_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.200_Dt0.100_U0.100_nu2.0e-05",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.2,
+        "D_tip": 0.1,
+        "U_inlet": 0.1,
+        "nu": 2e-05,
+        "Re": 1.0
+      },
+      "data_file": "laminar_L0.500_Db0.200_Dt0.100_U0.100_nu2.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.200_Dt0.100_U0.010_nu1.0e-06",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.2,
+        "D_tip": 0.1,
+        "U_inlet": 0.01,
+        "nu": 1e-06,
+        "Re": 2.0000000000000004
+      },
+      "data_file": "laminar_L1.000_Db0.200_Dt0.100_U0.010_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.400_Dt0.047_U0.050_nu1.0e-06",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.4,
+        "D_tip": 0.04666666666666667,
+        "U_inlet": 0.05,
+        "nu": 1e-06,
+        "Re": 20.000000000000004
+      },
+      "data_file": "laminar_L1.500_Db0.400_Dt0.047_U0.050_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.400_Dt0.073_U0.001_nu1.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.4,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.001,
+        "nu": 1e-06,
+        "Re": 0.4000000000000001
+      },
+      "data_file": "laminar_L0.500_Db0.400_Dt0.073_U0.001_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.300_Dt0.100_U0.050_nu5.0e-06",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.1,
+        "U_inlet": 0.05,
+        "nu": 5e-06,
+        "Re": 3.0
+      },
+      "data_file": "laminar_L2.000_Db0.300_Dt0.100_U0.050_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.300_Dt0.020_U0.100_nu1.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.02,
+        "U_inlet": 0.1,
+        "nu": 1e-06,
+        "Re": 30.000000000000007
+      },
+      "data_file": "laminar_L0.500_Db0.300_Dt0.020_U0.100_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.200_Dt0.047_U0.001_nu1.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.2,
+        "D_tip": 0.04666666666666667,
+        "U_inlet": 0.001,
+        "nu": 1e-06,
+        "Re": 0.20000000000000004
+      },
+      "data_file": "laminar_L0.500_Db0.200_Dt0.047_U0.001_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.400_Dt0.100_U0.010_nu1.0e-05",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.4,
+        "D_tip": 0.1,
+        "U_inlet": 0.01,
+        "nu": 1e-05,
+        "Re": 0.4
+      },
+      "data_file": "laminar_L0.500_Db0.400_Dt0.100_U0.010_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.200_Dt0.073_U0.001_nu1.0e-05",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.2,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.001,
+        "nu": 1e-05,
+        "Re": 0.02
+      },
+      "data_file": "laminar_L1.000_Db0.200_Dt0.073_U0.001_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.400_Dt0.100_U0.100_nu1.0e-05",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.4,
+        "D_tip": 0.1,
+        "U_inlet": 0.1,
+        "nu": 1e-05,
+        "Re": 4.0
+      },
+      "data_file": "laminar_L2.000_Db0.400_Dt0.100_U0.100_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.200_Dt0.073_U0.050_nu1.0e-06",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.2,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.05,
+        "nu": 1e-06,
+        "Re": 10.000000000000002
+      },
+      "data_file": "laminar_L1.500_Db0.200_Dt0.073_U0.050_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.100_Dt0.073_U0.010_nu5.0e-06",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.1,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.01,
+        "nu": 5e-06,
+        "Re": 0.2
+      },
+      "data_file": "laminar_L1.500_Db0.100_Dt0.073_U0.010_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.100_Dt0.100_U0.050_nu5.0e-06",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.1,
+        "D_tip": 0.1,
+        "U_inlet": 0.05,
+        "nu": 5e-06,
+        "Re": 1.0
+      },
+      "data_file": "laminar_L1.000_Db0.100_Dt0.100_U0.050_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.200_Dt0.073_U0.100_nu1.0e-05",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.2,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.1,
+        "nu": 1e-05,
+        "Re": 2.0
+      },
+      "data_file": "laminar_L1.500_Db0.200_Dt0.073_U0.100_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.300_Dt0.073_U0.001_nu5.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.001,
+        "nu": 5e-06,
+        "Re": 0.060000000000000005
+      },
+      "data_file": "laminar_L0.500_Db0.300_Dt0.073_U0.001_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.400_Dt0.100_U0.050_nu1.0e-06",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.4,
+        "D_tip": 0.1,
+        "U_inlet": 0.05,
+        "nu": 1e-06,
+        "Re": 20.000000000000004
+      },
+      "data_file": "laminar_L2.000_Db0.400_Dt0.100_U0.050_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.200_Dt0.073_U0.010_nu1.0e-05",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.2,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.01,
+        "nu": 1e-05,
+        "Re": 0.2
+      },
+      "data_file": "laminar_L1.500_Db0.200_Dt0.073_U0.010_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.300_Dt0.073_U0.001_nu5.0e-06",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.001,
+        "nu": 5e-06,
+        "Re": 0.060000000000000005
+      },
+      "data_file": "laminar_L2.000_Db0.300_Dt0.073_U0.001_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.400_Dt0.100_U0.050_nu1.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.4,
+        "D_tip": 0.1,
+        "U_inlet": 0.05,
+        "nu": 1e-06,
+        "Re": 20.000000000000004
+      },
+      "data_file": "laminar_L0.500_Db0.400_Dt0.100_U0.050_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.100_Dt0.073_U0.100_nu5.0e-06",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.1,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.1,
+        "nu": 5e-06,
+        "Re": 2.0
+      },
+      "data_file": "laminar_L1.500_Db0.100_Dt0.073_U0.100_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.200_Dt0.100_U0.001_nu1.0e-06",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.2,
+        "D_tip": 0.1,
+        "U_inlet": 0.001,
+        "nu": 1e-06,
+        "Re": 0.20000000000000004
+      },
+      "data_file": "laminar_L1.500_Db0.200_Dt0.100_U0.001_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.200_Dt0.100_U0.050_nu1.0e-05",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.2,
+        "D_tip": 0.1,
+        "U_inlet": 0.05,
+        "nu": 1e-05,
+        "Re": 1.0
+      },
+      "data_file": "laminar_L1.000_Db0.200_Dt0.100_U0.050_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.400_Dt0.100_U0.010_nu1.0e-05",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.4,
+        "D_tip": 0.1,
+        "U_inlet": 0.01,
+        "nu": 1e-05,
+        "Re": 0.4
+      },
+      "data_file": "laminar_L2.000_Db0.400_Dt0.100_U0.010_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.200_Dt0.047_U0.001_nu1.0e-06",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.2,
+        "D_tip": 0.04666666666666667,
+        "U_inlet": 0.001,
+        "nu": 1e-06,
+        "Re": 0.20000000000000004
+      },
+      "data_file": "laminar_L2.000_Db0.200_Dt0.047_U0.001_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.400_Dt0.100_U0.100_nu1.0e-05",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.4,
+        "D_tip": 0.1,
+        "U_inlet": 0.1,
+        "nu": 1e-05,
+        "Re": 4.0
+      },
+      "data_file": "laminar_L0.500_Db0.400_Dt0.100_U0.100_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.100_Dt0.073_U0.001_nu5.0e-06",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.1,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.001,
+        "nu": 5e-06,
+        "Re": 0.02
+      },
+      "data_file": "laminar_L1.000_Db0.100_Dt0.073_U0.001_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.400_Dt0.073_U0.001_nu1.0e-06",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.4,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.001,
+        "nu": 1e-06,
+        "Re": 0.4000000000000001
+      },
+      "data_file": "laminar_L2.000_Db0.400_Dt0.073_U0.001_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.300_Dt0.100_U0.050_nu5.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.1,
+        "U_inlet": 0.05,
+        "nu": 5e-06,
+        "Re": 3.0
+      },
+      "data_file": "laminar_L0.500_Db0.300_Dt0.100_U0.050_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.200_Dt0.100_U0.100_nu1.0e-06",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.2,
+        "D_tip": 0.1,
+        "U_inlet": 0.1,
+        "nu": 1e-06,
+        "Re": 20.000000000000004
+      },
+      "data_file": "laminar_L1.000_Db0.200_Dt0.100_U0.100_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.200_Dt0.100_U0.010_nu2.0e-05",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.2,
+        "D_tip": 0.1,
+        "U_inlet": 0.01,
+        "nu": 2e-05,
+        "Re": 0.1
+      },
+      "data_file": "laminar_L0.500_Db0.200_Dt0.100_U0.010_nu2.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.400_Dt0.073_U0.001_nu5.0e-06",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.4,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.001,
+        "nu": 5e-06,
+        "Re": 0.08
+      },
+      "data_file": "laminar_L1.500_Db0.400_Dt0.073_U0.001_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.400_Dt0.020_U0.001_nu1.0e-06",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.4,
+        "D_tip": 0.02,
+        "U_inlet": 0.001,
+        "nu": 1e-06,
+        "Re": 0.4000000000000001
+      },
+      "data_file": "laminar_L1.000_Db0.400_Dt0.020_U0.001_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.400_Dt0.047_U0.050_nu5.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.4,
+        "D_tip": 0.04666666666666667,
+        "U_inlet": 0.05,
+        "nu": 5e-06,
+        "Re": 4.0
+      },
+      "data_file": "laminar_L0.500_Db0.400_Dt0.047_U0.050_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.300_Dt0.073_U0.100_nu1.0e-06",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.1,
+        "nu": 1e-06,
+        "Re": 30.000000000000007
+      },
+      "data_file": "laminar_L1.000_Db0.300_Dt0.073_U0.100_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.200_Dt0.073_U0.050_nu5.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.2,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.05,
+        "nu": 5e-06,
+        "Re": 2.0
+      },
+      "data_file": "laminar_L0.500_Db0.200_Dt0.073_U0.050_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.400_Dt0.073_U0.100_nu5.0e-06",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.4,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.1,
+        "nu": 5e-06,
+        "Re": 8.0
+      },
+      "data_file": "laminar_L1.000_Db0.400_Dt0.073_U0.100_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.100_Dt0.073_U0.010_nu1.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.1,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.01,
+        "nu": 1e-06,
+        "Re": 1.0000000000000002
+      },
+      "data_file": "laminar_L0.500_Db0.100_Dt0.073_U0.010_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.200_Dt0.100_U0.001_nu5.0e-06",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.2,
+        "D_tip": 0.1,
+        "U_inlet": 0.001,
+        "nu": 5e-06,
+        "Re": 0.04
+      },
+      "data_file": "laminar_L2.000_Db0.200_Dt0.100_U0.001_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.400_Dt0.020_U0.100_nu1.0e-06",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.4,
+        "D_tip": 0.02,
+        "U_inlet": 0.1,
+        "nu": 1e-06,
+        "Re": 40.00000000000001
+      },
+      "data_file": "laminar_L1.500_Db0.400_Dt0.020_U0.100_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.300_Dt0.100_U0.010_nu1.0e-05",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.1,
+        "U_inlet": 0.01,
+        "nu": 1e-05,
+        "Re": 0.30000000000000004
+      },
+      "data_file": "laminar_L1.500_Db0.300_Dt0.100_U0.010_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.100_Dt0.073_U0.100_nu1.0e-06",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.1,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.1,
+        "nu": 1e-06,
+        "Re": 10.000000000000002
+      },
+      "data_file": "laminar_L2.000_Db0.100_Dt0.073_U0.100_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.300_Dt0.073_U0.050_nu1.0e-05",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.05,
+        "nu": 1e-05,
+        "Re": 1.5
+      },
+      "data_file": "laminar_L1.000_Db0.300_Dt0.073_U0.050_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.300_Dt0.073_U0.001_nu1.0e-06",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.001,
+        "nu": 1e-06,
+        "Re": 0.30000000000000004
+      },
+      "data_file": "laminar_L1.500_Db0.300_Dt0.073_U0.001_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.300_Dt0.047_U0.050_nu1.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.04666666666666667,
+        "U_inlet": 0.05,
+        "nu": 1e-06,
+        "Re": 15.000000000000004
+      },
+      "data_file": "laminar_L0.500_Db0.300_Dt0.047_U0.050_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.100_Dt0.100_U0.001_nu1.0e-05",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.1,
+        "D_tip": 0.1,
+        "U_inlet": 0.001,
+        "nu": 1e-05,
+        "Re": 0.01
+      },
+      "data_file": "laminar_L0.500_Db0.100_Dt0.100_U0.001_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.300_Dt0.020_U0.100_nu1.0e-06",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.02,
+        "U_inlet": 0.1,
+        "nu": 1e-06,
+        "Re": 30.000000000000007
+      },
+      "data_file": "laminar_L1.500_Db0.300_Dt0.020_U0.100_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.200_Dt0.047_U0.001_nu1.0e-06",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.2,
+        "D_tip": 0.04666666666666667,
+        "U_inlet": 0.001,
+        "nu": 1e-06,
+        "Re": 0.20000000000000004
+      },
+      "data_file": "laminar_L1.500_Db0.200_Dt0.047_U0.001_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.400_Dt0.100_U0.010_nu1.0e-05",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.4,
+        "D_tip": 0.1,
+        "U_inlet": 0.01,
+        "nu": 1e-05,
+        "Re": 0.4
+      },
+      "data_file": "laminar_L1.500_Db0.400_Dt0.100_U0.010_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.300_Dt0.073_U0.100_nu5.0e-06",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.1,
+        "nu": 5e-06,
+        "Re": 6.0
+      },
+      "data_file": "laminar_L1.000_Db0.300_Dt0.073_U0.100_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.200_Dt0.073_U0.050_nu1.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.2,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.05,
+        "nu": 1e-06,
+        "Re": 10.000000000000002
+      },
+      "data_file": "laminar_L0.500_Db0.200_Dt0.073_U0.050_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.400_Dt0.047_U0.050_nu1.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.4,
+        "D_tip": 0.04666666666666667,
+        "U_inlet": 0.05,
+        "nu": 1e-06,
+        "Re": 20.000000000000004
+      },
+      "data_file": "laminar_L0.500_Db0.400_Dt0.047_U0.050_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.400_Dt0.073_U0.050_nu1.0e-05",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.4,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.05,
+        "nu": 1e-05,
+        "Re": 2.0
+      },
+      "data_file": "laminar_L1.000_Db0.400_Dt0.073_U0.050_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.400_Dt0.073_U0.001_nu1.0e-06",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.4,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.001,
+        "nu": 1e-06,
+        "Re": 0.4000000000000001
+      },
+      "data_file": "laminar_L1.500_Db0.400_Dt0.073_U0.001_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.200_Dt0.047_U0.100_nu1.0e-06",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.2,
+        "D_tip": 0.04666666666666667,
+        "U_inlet": 0.1,
+        "nu": 1e-06,
+        "Re": 20.000000000000004
+      },
+      "data_file": "laminar_L1.000_Db0.200_Dt0.047_U0.100_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.300_Dt0.073_U0.001_nu2.0e-05",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.001,
+        "nu": 2e-05,
+        "Re": 0.015000000000000001
+      },
+      "data_file": "laminar_L1.000_Db0.300_Dt0.073_U0.001_nu2.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.300_Dt0.047_U0.050_nu5.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.04666666666666667,
+        "U_inlet": 0.05,
+        "nu": 5e-06,
+        "Re": 3.0
+      },
+      "data_file": "laminar_L0.500_Db0.300_Dt0.047_U0.050_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.100_Dt0.100_U0.050_nu2.0e-05",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.1,
+        "D_tip": 0.1,
+        "U_inlet": 0.05,
+        "nu": 2e-05,
+        "Re": 0.25
+      },
+      "data_file": "laminar_L0.500_Db0.100_Dt0.100_U0.050_nu2.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.300_Dt0.073_U0.001_nu5.0e-06",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.001,
+        "nu": 5e-06,
+        "Re": 0.060000000000000005
+      },
+      "data_file": "laminar_L1.500_Db0.300_Dt0.073_U0.001_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.200_Dt0.073_U0.100_nu1.0e-05",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.2,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.1,
+        "nu": 1e-05,
+        "Re": 2.0
+      },
+      "data_file": "laminar_L0.500_Db0.200_Dt0.073_U0.100_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.100_Dt0.073_U0.100_nu5.0e-06",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.1,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.1,
+        "nu": 5e-06,
+        "Re": 2.0
+      },
+      "data_file": "laminar_L2.000_Db0.100_Dt0.073_U0.100_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.400_Dt0.073_U0.100_nu1.0e-06",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.4,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.1,
+        "nu": 1e-06,
+        "Re": 40.00000000000001
+      },
+      "data_file": "laminar_L1.000_Db0.400_Dt0.073_U0.100_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.100_Dt0.073_U0.010_nu5.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.1,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.01,
+        "nu": 5e-06,
+        "Re": 0.2
+      },
+      "data_file": "laminar_L0.500_Db0.100_Dt0.073_U0.010_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.200_Dt0.100_U0.001_nu1.0e-06",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.2,
+        "D_tip": 0.1,
+        "U_inlet": 0.001,
+        "nu": 1e-06,
+        "Re": 0.20000000000000004
+      },
+      "data_file": "laminar_L2.000_Db0.200_Dt0.100_U0.001_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.200_Dt0.100_U0.001_nu5.0e-06",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.2,
+        "D_tip": 0.1,
+        "U_inlet": 0.001,
+        "nu": 5e-06,
+        "Re": 0.04
+      },
+      "data_file": "laminar_L1.500_Db0.200_Dt0.100_U0.001_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.300_Dt0.100_U0.100_nu1.0e-05",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.1,
+        "U_inlet": 0.1,
+        "nu": 1e-05,
+        "Re": 3.0
+      },
+      "data_file": "laminar_L0.500_Db0.300_Dt0.100_U0.100_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.400_Dt0.020_U0.010_nu1.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.4,
+        "D_tip": 0.02,
+        "U_inlet": 0.01,
+        "nu": 1e-06,
+        "Re": 4.000000000000001
+      },
+      "data_file": "laminar_L0.500_Db0.400_Dt0.020_U0.010_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.100_Dt0.073_U0.100_nu1.0e-06",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.1,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.1,
+        "nu": 1e-06,
+        "Re": 10.000000000000002
+      },
+      "data_file": "laminar_L1.500_Db0.100_Dt0.073_U0.100_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.300_Dt0.100_U0.010_nu1.0e-05",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.1,
+        "U_inlet": 0.01,
+        "nu": 1e-05,
+        "Re": 0.30000000000000004
+      },
+      "data_file": "laminar_L2.000_Db0.300_Dt0.100_U0.010_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.200_Dt0.100_U0.001_nu2.0e-05",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.2,
+        "D_tip": 0.1,
+        "U_inlet": 0.001,
+        "nu": 2e-05,
+        "Re": 0.01
+      },
+      "data_file": "laminar_L1.000_Db0.200_Dt0.100_U0.001_nu2.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.400_Dt0.020_U0.100_nu1.0e-06",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.4,
+        "D_tip": 0.02,
+        "U_inlet": 0.1,
+        "nu": 1e-06,
+        "Re": 40.00000000000001
+      },
+      "data_file": "laminar_L2.000_Db0.400_Dt0.020_U0.100_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.300_Dt0.073_U0.001_nu1.0e-06",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.001,
+        "nu": 1e-06,
+        "Re": 0.30000000000000004
+      },
+      "data_file": "laminar_L2.000_Db0.300_Dt0.073_U0.001_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.400_Dt0.100_U0.050_nu5.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.4,
+        "D_tip": 0.1,
+        "U_inlet": 0.05,
+        "nu": 5e-06,
+        "Re": 4.0
+      },
+      "data_file": "laminar_L0.500_Db0.400_Dt0.100_U0.050_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.400_Dt0.073_U0.001_nu5.0e-06",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.4,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.001,
+        "nu": 5e-06,
+        "Re": 0.08
+      },
+      "data_file": "laminar_L2.000_Db0.400_Dt0.073_U0.001_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.300_Dt0.100_U0.050_nu1.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.1,
+        "U_inlet": 0.05,
+        "nu": 1e-06,
+        "Re": 15.000000000000004
+      },
+      "data_file": "laminar_L0.500_Db0.300_Dt0.100_U0.050_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.200_Dt0.100_U0.100_nu5.0e-06",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.2,
+        "D_tip": 0.1,
+        "U_inlet": 0.1,
+        "nu": 5e-06,
+        "Re": 4.0
+      },
+      "data_file": "laminar_L1.000_Db0.200_Dt0.100_U0.100_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.100_Dt0.073_U0.050_nu1.0e-05",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.1,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.05,
+        "nu": 1e-05,
+        "Re": 0.5
+      },
+      "data_file": "laminar_L1.500_Db0.100_Dt0.073_U0.050_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.100_Dt0.073_U0.001_nu1.0e-06",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.1,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.001,
+        "nu": 1e-06,
+        "Re": 0.10000000000000002
+      },
+      "data_file": "laminar_L1.000_Db0.100_Dt0.073_U0.001_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.100_Dt0.100_U0.010_nu1.0e-05",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.1,
+        "D_tip": 0.1,
+        "U_inlet": 0.01,
+        "nu": 1e-05,
+        "Re": 0.1
+      },
+      "data_file": "laminar_L1.000_Db0.100_Dt0.100_U0.010_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.200_Dt0.073_U0.050_nu5.0e-06",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.2,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.05,
+        "nu": 5e-06,
+        "Re": 2.0
+      },
+      "data_file": "laminar_L1.500_Db0.200_Dt0.073_U0.050_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.100_Dt0.100_U0.100_nu1.0e-05",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.1,
+        "D_tip": 0.1,
+        "U_inlet": 0.1,
+        "nu": 1e-05,
+        "Re": 1.0
+      },
+      "data_file": "laminar_L1.000_Db0.100_Dt0.100_U0.100_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.200_Dt0.047_U0.001_nu5.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.2,
+        "D_tip": 0.04666666666666667,
+        "U_inlet": 0.001,
+        "nu": 5e-06,
+        "Re": 0.04
+      },
+      "data_file": "laminar_L0.500_Db0.200_Dt0.047_U0.001_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.200_Dt0.100_U0.010_nu2.0e-05",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.2,
+        "D_tip": 0.1,
+        "U_inlet": 0.01,
+        "nu": 2e-05,
+        "Re": 0.1
+      },
+      "data_file": "laminar_L1.500_Db0.200_Dt0.100_U0.010_nu2.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.400_Dt0.073_U0.001_nu5.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.4,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.001,
+        "nu": 5e-06,
+        "Re": 0.08
+      },
+      "data_file": "laminar_L0.500_Db0.400_Dt0.073_U0.001_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.300_Dt0.100_U0.050_nu1.0e-06",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.1,
+        "U_inlet": 0.05,
+        "nu": 1e-06,
+        "Re": 15.000000000000004
+      },
+      "data_file": "laminar_L2.000_Db0.300_Dt0.100_U0.050_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.200_Dt0.100_U0.010_nu5.0e-06",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.2,
+        "D_tip": 0.1,
+        "U_inlet": 0.01,
+        "nu": 5e-06,
+        "Re": 0.4
+      },
+      "data_file": "laminar_L1.000_Db0.200_Dt0.100_U0.010_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.300_Dt0.073_U0.001_nu1.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.001,
+        "nu": 1e-06,
+        "Re": 0.30000000000000004
+      },
+      "data_file": "laminar_L0.500_Db0.300_Dt0.073_U0.001_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.400_Dt0.100_U0.050_nu5.0e-06",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.4,
+        "D_tip": 0.1,
+        "U_inlet": 0.05,
+        "nu": 5e-06,
+        "Re": 4.0
+      },
+      "data_file": "laminar_L2.000_Db0.400_Dt0.100_U0.050_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.100_Dt0.100_U0.050_nu1.0e-06",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.1,
+        "D_tip": 0.1,
+        "U_inlet": 0.05,
+        "nu": 1e-06,
+        "Re": 5.000000000000001
+      },
+      "data_file": "laminar_L1.000_Db0.100_Dt0.100_U0.050_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.300_Dt0.047_U0.050_nu1.0e-06",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.04666666666666667,
+        "U_inlet": 0.05,
+        "nu": 1e-06,
+        "Re": 15.000000000000004
+      },
+      "data_file": "laminar_L1.500_Db0.300_Dt0.047_U0.050_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.100_Dt0.100_U0.001_nu1.0e-05",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.1,
+        "D_tip": 0.1,
+        "U_inlet": 0.001,
+        "nu": 1e-05,
+        "Re": 0.01
+      },
+      "data_file": "laminar_L1.500_Db0.100_Dt0.100_U0.001_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.100_Dt0.073_U0.010_nu1.0e-06",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.1,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.01,
+        "nu": 1e-06,
+        "Re": 1.0000000000000002
+      },
+      "data_file": "laminar_L1.500_Db0.100_Dt0.073_U0.010_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.300_Dt0.100_U0.100_nu1.0e-05",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.1,
+        "U_inlet": 0.1,
+        "nu": 1e-05,
+        "Re": 3.0
+      },
+      "data_file": "laminar_L2.000_Db0.300_Dt0.100_U0.100_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.400_Dt0.020_U0.100_nu1.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.4,
+        "D_tip": 0.02,
+        "U_inlet": 0.1,
+        "nu": 1e-06,
+        "Re": 40.00000000000001
+      },
+      "data_file": "laminar_L0.500_Db0.400_Dt0.020_U0.100_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.300_Dt0.100_U0.010_nu1.0e-05",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.1,
+        "U_inlet": 0.01,
+        "nu": 1e-05,
+        "Re": 0.30000000000000004
+      },
+      "data_file": "laminar_L0.500_Db0.300_Dt0.100_U0.010_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.100_Dt0.073_U0.100_nu5.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.1,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.1,
+        "nu": 5e-06,
+        "Re": 2.0
+      },
+      "data_file": "laminar_L0.500_Db0.100_Dt0.073_U0.100_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.400_Dt0.073_U0.010_nu1.0e-06",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.4,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.01,
+        "nu": 1e-06,
+        "Re": 4.000000000000001
+      },
+      "data_file": "laminar_L1.000_Db0.400_Dt0.073_U0.010_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.100_Dt0.073_U0.010_nu5.0e-06",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.1,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.01,
+        "nu": 5e-06,
+        "Re": 0.2
+      },
+      "data_file": "laminar_L2.000_Db0.100_Dt0.073_U0.010_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.200_Dt0.100_U0.001_nu1.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.2,
+        "D_tip": 0.1,
+        "U_inlet": 0.001,
+        "nu": 1e-06,
+        "Re": 0.20000000000000004
+      },
+      "data_file": "laminar_L0.500_Db0.200_Dt0.100_U0.001_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.200_Dt0.073_U0.010_nu1.0e-05",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.2,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.01,
+        "nu": 1e-05,
+        "Re": 0.2
+      },
+      "data_file": "laminar_L0.500_Db0.200_Dt0.073_U0.010_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.400_Dt0.100_U0.050_nu1.0e-06",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.4,
+        "D_tip": 0.1,
+        "U_inlet": 0.05,
+        "nu": 1e-06,
+        "Re": 20.000000000000004
+      },
+      "data_file": "laminar_L1.500_Db0.400_Dt0.100_U0.050_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.200_Dt0.073_U0.100_nu1.0e-05",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.2,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.1,
+        "nu": 1e-05,
+        "Re": 2.0
+      },
+      "data_file": "laminar_L2.000_Db0.200_Dt0.073_U0.100_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.400_Dt0.100_U0.001_nu1.0e-05",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.4,
+        "D_tip": 0.1,
+        "U_inlet": 0.001,
+        "nu": 1e-05,
+        "Re": 0.04
+      },
+      "data_file": "laminar_L1.000_Db0.400_Dt0.100_U0.001_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.200_Dt0.047_U0.010_nu1.0e-06",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.2,
+        "D_tip": 0.04666666666666667,
+        "U_inlet": 0.01,
+        "nu": 1e-06,
+        "Re": 2.0000000000000004
+      },
+      "data_file": "laminar_L1.000_Db0.200_Dt0.047_U0.010_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.400_Dt0.047_U0.050_nu1.0e-06",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.4,
+        "D_tip": 0.04666666666666667,
+        "U_inlet": 0.05,
+        "nu": 1e-06,
+        "Re": 20.000000000000004
+      },
+      "data_file": "laminar_L2.000_Db0.400_Dt0.047_U0.050_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.300_Dt0.100_U0.050_nu2.0e-05",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.1,
+        "U_inlet": 0.05,
+        "nu": 2e-05,
+        "Re": 0.75
+      },
+      "data_file": "laminar_L1.000_Db0.300_Dt0.100_U0.050_nu2.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.300_Dt0.100_U0.050_nu5.0e-06",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.1,
+        "U_inlet": 0.05,
+        "nu": 5e-06,
+        "Re": 3.0
+      },
+      "data_file": "laminar_L1.500_Db0.300_Dt0.100_U0.050_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.300_Dt0.073_U0.010_nu5.0e-06",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.01,
+        "nu": 5e-06,
+        "Re": 0.6000000000000001
+      },
+      "data_file": "laminar_L1.000_Db0.300_Dt0.073_U0.010_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.200_Dt0.073_U0.050_nu1.0e-06",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.2,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.05,
+        "nu": 1e-06,
+        "Re": 10.000000000000002
+      },
+      "data_file": "laminar_L2.000_Db0.200_Dt0.073_U0.050_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.400_Dt0.100_U0.100_nu1.0e-05",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.4,
+        "D_tip": 0.1,
+        "U_inlet": 0.1,
+        "nu": 1e-05,
+        "Re": 4.0
+      },
+      "data_file": "laminar_L1.500_Db0.400_Dt0.100_U0.100_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.400_Dt0.100_U0.100_nu2.0e-05",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.4,
+        "D_tip": 0.1,
+        "U_inlet": 0.1,
+        "nu": 2e-05,
+        "Re": 2.0
+      },
+      "data_file": "laminar_L2.000_Db0.400_Dt0.100_U0.100_nu2.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.300_Dt0.047_U0.100_nu1.0e-06",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.04666666666666667,
+        "U_inlet": 0.1,
+        "nu": 1e-06,
+        "Re": 30.000000000000007
+      },
+      "data_file": "laminar_L1.000_Db0.300_Dt0.047_U0.100_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.300_Dt0.073_U0.010_nu1.0e-05",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.01,
+        "nu": 1e-05,
+        "Re": 0.30000000000000004
+      },
+      "data_file": "laminar_L2.000_Db0.300_Dt0.073_U0.010_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.200_Dt0.047_U0.050_nu5.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.2,
+        "D_tip": 0.04666666666666667,
+        "U_inlet": 0.05,
+        "nu": 5e-06,
+        "Re": 2.0
+      },
+      "data_file": "laminar_L0.500_Db0.200_Dt0.047_U0.050_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.100_Dt0.100_U0.100_nu1.0e-06",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.1,
+        "D_tip": 0.1,
+        "U_inlet": 0.1,
+        "nu": 1e-06,
+        "Re": 10.000000000000002
+      },
+      "data_file": "laminar_L1.500_Db0.100_Dt0.100_U0.100_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.400_Dt0.100_U0.010_nu2.0e-05",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.4,
+        "D_tip": 0.1,
+        "U_inlet": 0.01,
+        "nu": 2e-05,
+        "Re": 0.2
+      },
+      "data_file": "laminar_L0.500_Db0.400_Dt0.100_U0.010_nu2.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.300_Dt0.073_U0.100_nu1.0e-05",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.1,
+        "nu": 1e-05,
+        "Re": 3.0
+      },
+      "data_file": "laminar_L0.500_Db0.300_Dt0.073_U0.100_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.200_Dt0.073_U0.001_nu5.0e-06",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.2,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.001,
+        "nu": 5e-06,
+        "Re": 0.04
+      },
+      "data_file": "laminar_L1.500_Db0.200_Dt0.073_U0.001_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.400_Dt0.047_U0.001_nu5.0e-06",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.4,
+        "D_tip": 0.04666666666666667,
+        "U_inlet": 0.001,
+        "nu": 5e-06,
+        "Re": 0.08
+      },
+      "data_file": "laminar_L1.500_Db0.400_Dt0.047_U0.001_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.300_Dt0.100_U0.001_nu1.0e-06",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.1,
+        "U_inlet": 0.001,
+        "nu": 1e-06,
+        "Re": 0.30000000000000004
+      },
+      "data_file": "laminar_L2.000_Db0.300_Dt0.100_U0.001_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.400_Dt0.073_U0.050_nu5.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.4,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.05,
+        "nu": 5e-06,
+        "Re": 4.0
+      },
+      "data_file": "laminar_L0.500_Db0.400_Dt0.073_U0.050_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.100_Dt0.100_U0.001_nu1.0e-06",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.1,
+        "D_tip": 0.1,
+        "U_inlet": 0.001,
+        "nu": 1e-06,
+        "Re": 0.10000000000000002
+      },
+      "data_file": "laminar_L1.000_Db0.100_Dt0.100_U0.001_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.100_Dt0.100_U0.050_nu1.0e-05",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.1,
+        "D_tip": 0.1,
+        "U_inlet": 0.05,
+        "nu": 1e-05,
+        "Re": 0.5
+      },
+      "data_file": "laminar_L1.500_Db0.100_Dt0.100_U0.050_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.300_Dt0.047_U0.001_nu1.0e-06",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.04666666666666667,
+        "U_inlet": 0.001,
+        "nu": 1e-06,
+        "Re": 0.30000000000000004
+      },
+      "data_file": "laminar_L1.500_Db0.300_Dt0.047_U0.001_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.200_Dt0.073_U0.100_nu5.0e-06",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.2,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.1,
+        "nu": 5e-06,
+        "Re": 4.0
+      },
+      "data_file": "laminar_L1.000_Db0.200_Dt0.073_U0.100_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.400_Dt0.100_U0.001_nu5.0e-06",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.4,
+        "D_tip": 0.1,
+        "U_inlet": 0.001,
+        "nu": 5e-06,
+        "Re": 0.08
+      },
+      "data_file": "laminar_L2.000_Db0.400_Dt0.100_U0.001_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.300_Dt0.073_U0.050_nu1.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.05,
+        "nu": 1e-06,
+        "Re": 15.000000000000004
+      },
+      "data_file": "laminar_L0.500_Db0.300_Dt0.073_U0.050_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.100_Dt0.047_U0.010_nu1.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.1,
+        "D_tip": 0.04666666666666667,
+        "U_inlet": 0.01,
+        "nu": 1e-06,
+        "Re": 1.0000000000000002
+      },
+      "data_file": "laminar_L0.500_Db0.100_Dt0.047_U0.010_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.100_Dt0.047_U0.100_nu1.0e-06",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.1,
+        "D_tip": 0.04666666666666667,
+        "U_inlet": 0.1,
+        "nu": 1e-06,
+        "Re": 10.000000000000002
+      },
+      "data_file": "laminar_L2.000_Db0.100_Dt0.047_U0.100_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.200_Dt0.100_U0.050_nu1.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.2,
+        "D_tip": 0.1,
+        "U_inlet": 0.05,
+        "nu": 1e-06,
+        "Re": 10.000000000000002
+      },
+      "data_file": "laminar_L0.500_Db0.200_Dt0.100_U0.050_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.300_Dt0.100_U0.100_nu5.0e-06",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.1,
+        "U_inlet": 0.1,
+        "nu": 5e-06,
+        "Re": 6.0
+      },
+      "data_file": "laminar_L1.000_Db0.300_Dt0.100_U0.100_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.400_Dt0.073_U0.010_nu1.0e-05",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.4,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.01,
+        "nu": 1e-05,
+        "Re": 0.4
+      },
+      "data_file": "laminar_L1.500_Db0.400_Dt0.073_U0.010_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.300_Dt0.100_U0.100_nu2.0e-05",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.1,
+        "U_inlet": 0.1,
+        "nu": 2e-05,
+        "Re": 1.5
+      },
+      "data_file": "laminar_L1.500_Db0.300_Dt0.100_U0.100_nu2.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.400_Dt0.100_U0.001_nu1.0e-06",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.4,
+        "D_tip": 0.1,
+        "U_inlet": 0.001,
+        "nu": 1e-06,
+        "Re": 0.4000000000000001
+      },
+      "data_file": "laminar_L1.500_Db0.400_Dt0.100_U0.001_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.400_Dt0.100_U0.050_nu1.0e-05",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.4,
+        "D_tip": 0.1,
+        "U_inlet": 0.05,
+        "nu": 1e-05,
+        "Re": 2.0
+      },
+      "data_file": "laminar_L1.000_Db0.400_Dt0.100_U0.050_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.200_Dt0.100_U0.100_nu1.0e-05",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.2,
+        "D_tip": 0.1,
+        "U_inlet": 0.1,
+        "nu": 1e-05,
+        "Re": 2.0
+      },
+      "data_file": "laminar_L0.500_Db0.200_Dt0.100_U0.100_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.300_Dt0.100_U0.001_nu5.0e-06",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.1,
+        "U_inlet": 0.001,
+        "nu": 5e-06,
+        "Re": 0.060000000000000005
+      },
+      "data_file": "laminar_L1.500_Db0.300_Dt0.100_U0.001_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.300_Dt0.100_U0.001_nu2.0e-05",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.1,
+        "U_inlet": 0.001,
+        "nu": 2e-05,
+        "Re": 0.015000000000000001
+      },
+      "data_file": "laminar_L1.000_Db0.300_Dt0.100_U0.001_nu2.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.200_Dt0.100_U0.010_nu1.0e-05",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.2,
+        "D_tip": 0.1,
+        "U_inlet": 0.01,
+        "nu": 1e-05,
+        "Re": 0.2
+      },
+      "data_file": "laminar_L2.000_Db0.200_Dt0.100_U0.010_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.400_Dt0.047_U0.001_nu1.0e-06",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.4,
+        "D_tip": 0.04666666666666667,
+        "U_inlet": 0.001,
+        "nu": 1e-06,
+        "Re": 0.4000000000000001
+      },
+      "data_file": "laminar_L2.000_Db0.400_Dt0.047_U0.001_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.100_Dt0.100_U0.010_nu5.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.1,
+        "D_tip": 0.1,
+        "U_inlet": 0.01,
+        "nu": 5e-06,
+        "Re": 0.2
+      },
+      "data_file": "laminar_L0.500_Db0.100_Dt0.100_U0.010_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.200_Dt0.073_U0.001_nu1.0e-06",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.2,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.001,
+        "nu": 1e-06,
+        "Re": 0.20000000000000004
+      },
+      "data_file": "laminar_L2.000_Db0.200_Dt0.073_U0.001_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.400_Dt0.100_U0.100_nu1.0e-06",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.4,
+        "D_tip": 0.1,
+        "U_inlet": 0.1,
+        "nu": 1e-06,
+        "Re": 40.00000000000001
+      },
+      "data_file": "laminar_L1.000_Db0.400_Dt0.100_U0.100_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.100_Dt0.100_U0.100_nu5.0e-06",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.1,
+        "D_tip": 0.1,
+        "U_inlet": 0.1,
+        "nu": 5e-06,
+        "Re": 2.0
+      },
+      "data_file": "laminar_L2.000_Db0.100_Dt0.100_U0.100_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.100_Dt0.100_U0.010_nu5.0e-06",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.1,
+        "D_tip": 0.1,
+        "U_inlet": 0.01,
+        "nu": 5e-06,
+        "Re": 0.2
+      },
+      "data_file": "laminar_L2.000_Db0.100_Dt0.100_U0.010_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.200_Dt0.073_U0.001_nu1.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.2,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.001,
+        "nu": 1e-06,
+        "Re": 0.20000000000000004
+      },
+      "data_file": "laminar_L0.500_Db0.200_Dt0.073_U0.001_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.400_Dt0.100_U0.010_nu1.0e-06",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.4,
+        "D_tip": 0.1,
+        "U_inlet": 0.01,
+        "nu": 1e-06,
+        "Re": 4.000000000000001
+      },
+      "data_file": "laminar_L1.000_Db0.400_Dt0.100_U0.010_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.100_Dt0.100_U0.100_nu5.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.1,
+        "D_tip": 0.1,
+        "U_inlet": 0.1,
+        "nu": 5e-06,
+        "Re": 2.0
+      },
+      "data_file": "laminar_L0.500_Db0.100_Dt0.100_U0.100_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.200_Dt0.047_U0.050_nu1.0e-06",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.2,
+        "D_tip": 0.04666666666666667,
+        "U_inlet": 0.05,
+        "nu": 1e-06,
+        "Re": 10.000000000000002
+      },
+      "data_file": "laminar_L1.500_Db0.200_Dt0.047_U0.050_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.400_Dt0.073_U0.001_nu1.0e-05",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.4,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.001,
+        "nu": 1e-05,
+        "Re": 0.04
+      },
+      "data_file": "laminar_L1.000_Db0.400_Dt0.073_U0.001_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.200_Dt0.100_U0.100_nu1.0e-05",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.2,
+        "D_tip": 0.1,
+        "U_inlet": 0.1,
+        "nu": 1e-05,
+        "Re": 2.0
+      },
+      "data_file": "laminar_L2.000_Db0.200_Dt0.100_U0.100_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.400_Dt0.073_U0.050_nu1.0e-06",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.4,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.05,
+        "nu": 1e-06,
+        "Re": 20.000000000000004
+      },
+      "data_file": "laminar_L1.500_Db0.400_Dt0.073_U0.050_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.400_Dt0.047_U0.001_nu1.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.4,
+        "D_tip": 0.04666666666666667,
+        "U_inlet": 0.001,
+        "nu": 1e-06,
+        "Re": 0.4000000000000001
+      },
+      "data_file": "laminar_L0.500_Db0.400_Dt0.047_U0.001_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.200_Dt0.100_U0.010_nu1.0e-05",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.2,
+        "D_tip": 0.1,
+        "U_inlet": 0.01,
+        "nu": 1e-05,
+        "Re": 0.2
+      },
+      "data_file": "laminar_L0.500_Db0.200_Dt0.100_U0.010_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.100_Dt0.100_U0.001_nu2.0e-05",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.1,
+        "D_tip": 0.1,
+        "U_inlet": 0.001,
+        "nu": 2e-05,
+        "Re": 0.005
+      },
+      "data_file": "laminar_L0.500_Db0.100_Dt0.100_U0.001_nu2.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.300_Dt0.073_U0.050_nu5.0e-06",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.05,
+        "nu": 5e-06,
+        "Re": 3.0
+      },
+      "data_file": "laminar_L1.500_Db0.300_Dt0.073_U0.050_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.300_Dt0.073_U0.050_nu2.0e-05",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.05,
+        "nu": 2e-05,
+        "Re": 0.75
+      },
+      "data_file": "laminar_L1.000_Db0.300_Dt0.073_U0.050_nu2.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.300_Dt0.047_U0.001_nu5.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.04666666666666667,
+        "U_inlet": 0.001,
+        "nu": 5e-06,
+        "Re": 0.060000000000000005
+      },
+      "data_file": "laminar_L0.500_Db0.300_Dt0.047_U0.001_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.300_Dt0.100_U0.010_nu2.0e-05",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.1,
+        "U_inlet": 0.01,
+        "nu": 2e-05,
+        "Re": 0.15000000000000002
+      },
+      "data_file": "laminar_L1.500_Db0.300_Dt0.100_U0.010_nu2.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.400_Dt0.073_U0.100_nu1.0e-05",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.4,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.1,
+        "nu": 1e-05,
+        "Re": 4.0
+      },
+      "data_file": "laminar_L1.500_Db0.400_Dt0.073_U0.100_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.200_Dt0.100_U0.050_nu1.0e-06",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.2,
+        "D_tip": 0.1,
+        "U_inlet": 0.05,
+        "nu": 1e-06,
+        "Re": 10.000000000000002
+      },
+      "data_file": "laminar_L2.000_Db0.200_Dt0.100_U0.050_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.300_Dt0.100_U0.010_nu5.0e-06",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.1,
+        "U_inlet": 0.01,
+        "nu": 5e-06,
+        "Re": 0.6000000000000001
+      },
+      "data_file": "laminar_L1.000_Db0.300_Dt0.100_U0.010_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.200_Dt0.100_U0.050_nu2.0e-05",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.2,
+        "D_tip": 0.1,
+        "U_inlet": 0.05,
+        "nu": 2e-05,
+        "Re": 0.5
+      },
+      "data_file": "laminar_L1.000_Db0.200_Dt0.100_U0.050_nu2.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.100_Dt0.047_U0.010_nu1.0e-06",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.1,
+        "D_tip": 0.04666666666666667,
+        "U_inlet": 0.01,
+        "nu": 1e-06,
+        "Re": 1.0000000000000002
+      },
+      "data_file": "laminar_L2.000_Db0.100_Dt0.047_U0.010_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.200_Dt0.100_U0.050_nu5.0e-06",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.2,
+        "D_tip": 0.1,
+        "U_inlet": 0.05,
+        "nu": 5e-06,
+        "Re": 2.0
+      },
+      "data_file": "laminar_L1.500_Db0.200_Dt0.100_U0.050_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.100_Dt0.047_U0.100_nu1.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.1,
+        "D_tip": 0.04666666666666667,
+        "U_inlet": 0.1,
+        "nu": 1e-06,
+        "Re": 10.000000000000002
+      },
+      "data_file": "laminar_L0.500_Db0.100_Dt0.047_U0.100_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.200_Dt0.073_U0.010_nu5.0e-06",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.2,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.01,
+        "nu": 5e-06,
+        "Re": 0.4
+      },
+      "data_file": "laminar_L1.000_Db0.200_Dt0.073_U0.010_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.400_Dt0.100_U0.001_nu5.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.4,
+        "D_tip": 0.1,
+        "U_inlet": 0.001,
+        "nu": 5e-06,
+        "Re": 0.08
+      },
+      "data_file": "laminar_L0.500_Db0.400_Dt0.100_U0.001_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.300_Dt0.073_U0.050_nu1.0e-06",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.05,
+        "nu": 1e-06,
+        "Re": 15.000000000000004
+      },
+      "data_file": "laminar_L2.000_Db0.300_Dt0.073_U0.050_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.100_Dt0.073_U0.050_nu1.0e-06",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.1,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.05,
+        "nu": 1e-06,
+        "Re": 5.000000000000001
+      },
+      "data_file": "laminar_L1.000_Db0.100_Dt0.073_U0.050_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.300_Dt0.100_U0.001_nu1.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.1,
+        "U_inlet": 0.001,
+        "nu": 1e-06,
+        "Re": 0.30000000000000004
+      },
+      "data_file": "laminar_L0.500_Db0.300_Dt0.100_U0.001_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.400_Dt0.073_U0.050_nu5.0e-06",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.4,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.05,
+        "nu": 5e-06,
+        "Re": 4.0
+      },
+      "data_file": "laminar_L2.000_Db0.400_Dt0.073_U0.050_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.300_Dt0.073_U0.010_nu1.0e-05",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.01,
+        "nu": 1e-05,
+        "Re": 0.30000000000000004
+      },
+      "data_file": "laminar_L0.500_Db0.300_Dt0.073_U0.010_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.400_Dt0.100_U0.100_nu2.0e-05",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.4,
+        "D_tip": 0.1,
+        "U_inlet": 0.1,
+        "nu": 2e-05,
+        "Re": 2.0
+      },
+      "data_file": "laminar_L0.500_Db0.400_Dt0.100_U0.100_nu2.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.300_Dt0.073_U0.100_nu1.0e-05",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.1,
+        "nu": 1e-05,
+        "Re": 3.0
+      },
+      "data_file": "laminar_L2.000_Db0.300_Dt0.073_U0.100_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.100_Dt0.100_U0.010_nu1.0e-06",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.1,
+        "D_tip": 0.1,
+        "U_inlet": 0.01,
+        "nu": 1e-06,
+        "Re": 1.0000000000000002
+      },
+      "data_file": "laminar_L1.500_Db0.100_Dt0.100_U0.010_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.300_Dt0.047_U0.010_nu1.0e-06",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.04666666666666667,
+        "U_inlet": 0.01,
+        "nu": 1e-06,
+        "Re": 3.0000000000000004
+      },
+      "data_file": "laminar_L1.000_Db0.300_Dt0.047_U0.010_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.400_Dt0.100_U0.010_nu2.0e-05",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.4,
+        "D_tip": 0.1,
+        "U_inlet": 0.01,
+        "nu": 2e-05,
+        "Re": 0.2
+      },
+      "data_file": "laminar_L2.000_Db0.400_Dt0.100_U0.010_nu2.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.400_Dt0.100_U0.001_nu1.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.4,
+        "D_tip": 0.1,
+        "U_inlet": 0.001,
+        "nu": 1e-06,
+        "Re": 0.4000000000000001
+      },
+      "data_file": "laminar_L0.500_Db0.400_Dt0.100_U0.001_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.300_Dt0.073_U0.050_nu5.0e-06",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.05,
+        "nu": 5e-06,
+        "Re": 3.0
+      },
+      "data_file": "laminar_L2.000_Db0.300_Dt0.073_U0.050_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.200_Dt0.073_U0.010_nu1.0e-06",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.2,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.01,
+        "nu": 1e-06,
+        "Re": 2.0000000000000004
+      },
+      "data_file": "laminar_L1.000_Db0.200_Dt0.073_U0.010_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.200_Dt0.100_U0.050_nu1.0e-06",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.2,
+        "D_tip": 0.1,
+        "U_inlet": 0.05,
+        "nu": 1e-06,
+        "Re": 10.000000000000002
+      },
+      "data_file": "laminar_L1.500_Db0.200_Dt0.100_U0.050_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.100_Dt0.047_U0.100_nu5.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.1,
+        "D_tip": 0.04666666666666667,
+        "U_inlet": 0.1,
+        "nu": 5e-06,
+        "Re": 2.0
+      },
+      "data_file": "laminar_L0.500_Db0.100_Dt0.047_U0.100_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.400_Dt0.073_U0.100_nu1.0e-05",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.4,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.1,
+        "nu": 1e-05,
+        "Re": 4.0
+      },
+      "data_file": "laminar_L2.000_Db0.400_Dt0.073_U0.100_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.200_Dt0.100_U0.001_nu1.0e-05",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.2,
+        "D_tip": 0.1,
+        "U_inlet": 0.001,
+        "nu": 1e-05,
+        "Re": 0.02
+      },
+      "data_file": "laminar_L1.000_Db0.200_Dt0.100_U0.001_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.400_Dt0.047_U0.010_nu1.0e-06",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.4,
+        "D_tip": 0.04666666666666667,
+        "U_inlet": 0.01,
+        "nu": 1e-06,
+        "Re": 4.000000000000001
+      },
+      "data_file": "laminar_L1.000_Db0.400_Dt0.047_U0.010_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.300_Dt0.100_U0.010_nu2.0e-05",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.1,
+        "U_inlet": 0.01,
+        "nu": 2e-05,
+        "Re": 0.15000000000000002
+      },
+      "data_file": "laminar_L2.000_Db0.300_Dt0.100_U0.010_nu2.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.400_Dt0.073_U0.010_nu1.0e-05",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.4,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.01,
+        "nu": 1e-05,
+        "Re": 0.4
+      },
+      "data_file": "laminar_L0.500_Db0.400_Dt0.073_U0.010_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.300_Dt0.100_U0.100_nu2.0e-05",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.1,
+        "U_inlet": 0.1,
+        "nu": 2e-05,
+        "Re": 1.5
+      },
+      "data_file": "laminar_L0.500_Db0.300_Dt0.100_U0.100_nu2.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.100_Dt0.100_U0.010_nu5.0e-06",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.1,
+        "D_tip": 0.1,
+        "U_inlet": 0.01,
+        "nu": 5e-06,
+        "Re": 0.2
+      },
+      "data_file": "laminar_L1.500_Db0.100_Dt0.100_U0.010_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.200_Dt0.047_U0.050_nu1.0e-06",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.2,
+        "D_tip": 0.04666666666666667,
+        "U_inlet": 0.05,
+        "nu": 1e-06,
+        "Re": 10.000000000000002
+      },
+      "data_file": "laminar_L2.000_Db0.200_Dt0.047_U0.050_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.300_Dt0.100_U0.001_nu5.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.1,
+        "U_inlet": 0.001,
+        "nu": 5e-06,
+        "Re": 0.060000000000000005
+      },
+      "data_file": "laminar_L0.500_Db0.300_Dt0.100_U0.001_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.400_Dt0.073_U0.050_nu1.0e-06",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.4,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.05,
+        "nu": 1e-06,
+        "Re": 20.000000000000004
+      },
+      "data_file": "laminar_L2.000_Db0.400_Dt0.073_U0.050_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.200_Dt0.100_U0.100_nu1.0e-05",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.2,
+        "D_tip": 0.1,
+        "U_inlet": 0.1,
+        "nu": 1e-05,
+        "Re": 2.0
+      },
+      "data_file": "laminar_L1.500_Db0.200_Dt0.100_U0.100_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.100_Dt0.073_U0.050_nu5.0e-06",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.1,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.05,
+        "nu": 5e-06,
+        "Re": 1.0
+      },
+      "data_file": "laminar_L1.000_Db0.100_Dt0.073_U0.050_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.400_Dt0.047_U0.001_nu5.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.4,
+        "D_tip": 0.04666666666666667,
+        "U_inlet": 0.001,
+        "nu": 5e-06,
+        "Re": 0.08
+      },
+      "data_file": "laminar_L0.500_Db0.400_Dt0.047_U0.001_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.400_Dt0.020_U0.050_nu1.0e-06",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.4,
+        "D_tip": 0.02,
+        "U_inlet": 0.05,
+        "nu": 1e-06,
+        "Re": 20.000000000000004
+      },
+      "data_file": "laminar_L1.000_Db0.400_Dt0.020_U0.050_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.400_Dt0.073_U0.050_nu5.0e-06",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.4,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.05,
+        "nu": 5e-06,
+        "Re": 4.0
+      },
+      "data_file": "laminar_L1.500_Db0.400_Dt0.073_U0.050_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.400_Dt0.100_U0.010_nu5.0e-06",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.4,
+        "D_tip": 0.1,
+        "U_inlet": 0.01,
+        "nu": 5e-06,
+        "Re": 0.8
+      },
+      "data_file": "laminar_L1.000_Db0.400_Dt0.100_U0.010_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.100_Dt0.100_U0.100_nu1.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.1,
+        "D_tip": 0.1,
+        "U_inlet": 0.1,
+        "nu": 1e-06,
+        "Re": 10.000000000000002
+      },
+      "data_file": "laminar_L0.500_Db0.100_Dt0.100_U0.100_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.400_Dt0.100_U0.010_nu2.0e-05",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.4,
+        "D_tip": 0.1,
+        "U_inlet": 0.01,
+        "nu": 2e-05,
+        "Re": 0.2
+      },
+      "data_file": "laminar_L1.500_Db0.400_Dt0.100_U0.010_nu2.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.100_Dt0.100_U0.010_nu1.0e-06",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.1,
+        "D_tip": 0.1,
+        "U_inlet": 0.01,
+        "nu": 1e-06,
+        "Re": 1.0000000000000002
+      },
+      "data_file": "laminar_L2.000_Db0.100_Dt0.100_U0.010_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.200_Dt0.073_U0.001_nu5.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.2,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.001,
+        "nu": 5e-06,
+        "Re": 0.04
+      },
+      "data_file": "laminar_L0.500_Db0.200_Dt0.073_U0.001_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.300_Dt0.073_U0.100_nu1.0e-05",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.1,
+        "nu": 1e-05,
+        "Re": 3.0
+      },
+      "data_file": "laminar_L1.500_Db0.300_Dt0.073_U0.100_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.300_Dt0.100_U0.010_nu1.0e-06",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.1,
+        "U_inlet": 0.01,
+        "nu": 1e-06,
+        "Re": 3.0000000000000004
+      },
+      "data_file": "laminar_L1.000_Db0.300_Dt0.100_U0.010_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.100_Dt0.047_U0.010_nu1.0e-06",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.1,
+        "D_tip": 0.04666666666666667,
+        "U_inlet": 0.01,
+        "nu": 1e-06,
+        "Re": 1.0000000000000002
+      },
+      "data_file": "laminar_L1.500_Db0.100_Dt0.047_U0.010_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.200_Dt0.100_U0.050_nu5.0e-06",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.2,
+        "D_tip": 0.1,
+        "U_inlet": 0.05,
+        "nu": 5e-06,
+        "Re": 2.0
+      },
+      "data_file": "laminar_L2.000_Db0.200_Dt0.100_U0.050_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.100_Dt0.100_U0.050_nu1.0e-05",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.1,
+        "D_tip": 0.1,
+        "U_inlet": 0.05,
+        "nu": 1e-05,
+        "Re": 0.5
+      },
+      "data_file": "laminar_L0.500_Db0.100_Dt0.100_U0.050_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.300_Dt0.047_U0.001_nu1.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.04666666666666667,
+        "U_inlet": 0.001,
+        "nu": 1e-06,
+        "Re": 0.30000000000000004
+      },
+      "data_file": "laminar_L0.500_Db0.300_Dt0.047_U0.001_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.300_Dt0.073_U0.001_nu1.0e-05",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.001,
+        "nu": 1e-05,
+        "Re": 0.030000000000000002
+      },
+      "data_file": "laminar_L1.000_Db0.300_Dt0.073_U0.001_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.300_Dt0.073_U0.050_nu1.0e-06",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.05,
+        "nu": 1e-06,
+        "Re": 15.000000000000004
+      },
+      "data_file": "laminar_L1.500_Db0.300_Dt0.073_U0.050_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.400_Dt0.100_U0.001_nu2.0e-05",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.4,
+        "D_tip": 0.1,
+        "U_inlet": 0.001,
+        "nu": 2e-05,
+        "Re": 0.02
+      },
+      "data_file": "laminar_L1.000_Db0.400_Dt0.100_U0.001_nu2.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.100_Dt0.100_U0.050_nu1.0e-05",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.1,
+        "D_tip": 0.1,
+        "U_inlet": 0.05,
+        "nu": 1e-05,
+        "Re": 0.5
+      },
+      "data_file": "laminar_L2.000_Db0.100_Dt0.100_U0.050_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.300_Dt0.047_U0.001_nu1.0e-06",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.04666666666666667,
+        "U_inlet": 0.001,
+        "nu": 1e-06,
+        "Re": 0.30000000000000004
+      },
+      "data_file": "laminar_L2.000_Db0.300_Dt0.047_U0.001_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.400_Dt0.100_U0.001_nu5.0e-06",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.4,
+        "D_tip": 0.1,
+        "U_inlet": 0.001,
+        "nu": 5e-06,
+        "Re": 0.08
+      },
+      "data_file": "laminar_L1.500_Db0.400_Dt0.100_U0.001_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.100_Dt0.047_U0.100_nu1.0e-06",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.1,
+        "D_tip": 0.04666666666666667,
+        "U_inlet": 0.1,
+        "nu": 1e-06,
+        "Re": 10.000000000000002
+      },
+      "data_file": "laminar_L1.500_Db0.100_Dt0.047_U0.100_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.200_Dt0.100_U0.050_nu5.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.2,
+        "D_tip": 0.1,
+        "U_inlet": 0.05,
+        "nu": 5e-06,
+        "Re": 2.0
+      },
+      "data_file": "laminar_L0.500_Db0.200_Dt0.100_U0.050_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.300_Dt0.100_U0.100_nu1.0e-06",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.1,
+        "U_inlet": 0.1,
+        "nu": 1e-06,
+        "Re": 30.000000000000007
+      },
+      "data_file": "laminar_L1.000_Db0.300_Dt0.100_U0.100_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.100_Dt0.100_U0.100_nu1.0e-06",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.1,
+        "D_tip": 0.1,
+        "U_inlet": 0.1,
+        "nu": 1e-06,
+        "Re": 10.000000000000002
+      },
+      "data_file": "laminar_L2.000_Db0.100_Dt0.100_U0.100_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.300_Dt0.073_U0.010_nu1.0e-05",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.01,
+        "nu": 1e-05,
+        "Re": 0.30000000000000004
+      },
+      "data_file": "laminar_L1.500_Db0.300_Dt0.073_U0.010_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.400_Dt0.100_U0.100_nu2.0e-05",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.4,
+        "D_tip": 0.1,
+        "U_inlet": 0.1,
+        "nu": 2e-05,
+        "Re": 2.0
+      },
+      "data_file": "laminar_L1.500_Db0.400_Dt0.100_U0.100_nu2.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.100_Dt0.100_U0.010_nu1.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.1,
+        "D_tip": 0.1,
+        "U_inlet": 0.01,
+        "nu": 1e-06,
+        "Re": 1.0000000000000002
+      },
+      "data_file": "laminar_L0.500_Db0.100_Dt0.100_U0.010_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.200_Dt0.073_U0.001_nu5.0e-06",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.2,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.001,
+        "nu": 5e-06,
+        "Re": 0.04
+      },
+      "data_file": "laminar_L2.000_Db0.200_Dt0.073_U0.001_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.400_Dt0.100_U0.100_nu5.0e-06",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.4,
+        "D_tip": 0.1,
+        "U_inlet": 0.1,
+        "nu": 5e-06,
+        "Re": 8.0
+      },
+      "data_file": "laminar_L1.000_Db0.400_Dt0.100_U0.100_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.100_Dt0.073_U0.001_nu1.0e-05",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.1,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.001,
+        "nu": 1e-05,
+        "Re": 0.01
+      },
+      "data_file": "laminar_L0.500_Db0.100_Dt0.073_U0.001_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.300_Dt0.100_U0.001_nu1.0e-06",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.1,
+        "U_inlet": 0.001,
+        "nu": 1e-06,
+        "Re": 0.30000000000000004
+      },
+      "data_file": "laminar_L1.500_Db0.300_Dt0.100_U0.001_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.100_Dt0.047_U0.001_nu1.0e-06",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.1,
+        "D_tip": 0.04666666666666667,
+        "U_inlet": 0.001,
+        "nu": 1e-06,
+        "Re": 0.10000000000000002
+      },
+      "data_file": "laminar_L1.000_Db0.100_Dt0.047_U0.001_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.300_Dt0.100_U0.050_nu1.0e-05",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.1,
+        "U_inlet": 0.05,
+        "nu": 1e-05,
+        "Re": 1.5
+      },
+      "data_file": "laminar_L1.000_Db0.300_Dt0.100_U0.050_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.300_Dt0.100_U0.001_nu5.0e-06",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.1,
+        "U_inlet": 0.001,
+        "nu": 5e-06,
+        "Re": 0.060000000000000005
+      },
+      "data_file": "laminar_L2.000_Db0.300_Dt0.100_U0.001_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.400_Dt0.073_U0.050_nu1.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.4,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.05,
+        "nu": 1e-06,
+        "Re": 20.000000000000004
+      },
+      "data_file": "laminar_L0.500_Db0.400_Dt0.073_U0.050_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.400_Dt0.047_U0.001_nu1.0e-06",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.4,
+        "D_tip": 0.04666666666666667,
+        "U_inlet": 0.001,
+        "nu": 1e-06,
+        "Re": 0.4000000000000001
+      },
+      "data_file": "laminar_L1.500_Db0.400_Dt0.047_U0.001_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.200_Dt0.100_U0.010_nu1.0e-05",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.2,
+        "D_tip": 0.1,
+        "U_inlet": 0.01,
+        "nu": 1e-05,
+        "Re": 0.2
+      },
+      "data_file": "laminar_L1.500_Db0.200_Dt0.100_U0.010_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.200_Dt0.073_U0.050_nu1.0e-05",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.2,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.05,
+        "nu": 1e-05,
+        "Re": 1.0
+      },
+      "data_file": "laminar_L1.000_Db0.200_Dt0.073_U0.050_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.200_Dt0.073_U0.001_nu1.0e-06",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.2,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.001,
+        "nu": 1e-06,
+        "Re": 0.20000000000000004
+      },
+      "data_file": "laminar_L1.500_Db0.200_Dt0.073_U0.001_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.200_Dt0.047_U0.050_nu1.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.2,
+        "D_tip": 0.04666666666666667,
+        "U_inlet": 0.05,
+        "nu": 1e-06,
+        "Re": 10.000000000000002
+      },
+      "data_file": "laminar_L0.500_Db0.200_Dt0.047_U0.050_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.100_Dt0.100_U0.100_nu5.0e-06",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.1,
+        "D_tip": 0.1,
+        "U_inlet": 0.1,
+        "nu": 5e-06,
+        "Re": 2.0
+      },
+      "data_file": "laminar_L1.500_Db0.100_Dt0.100_U0.100_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.300_Dt0.100_U0.010_nu2.0e-05",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.1,
+        "U_inlet": 0.01,
+        "nu": 2e-05,
+        "Re": 0.15000000000000002
+      },
+      "data_file": "laminar_L0.500_Db0.300_Dt0.100_U0.010_nu2.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.400_Dt0.073_U0.100_nu1.0e-05",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.4,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.1,
+        "nu": 1e-05,
+        "Re": 4.0
+      },
+      "data_file": "laminar_L0.500_Db0.400_Dt0.073_U0.100_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.300_Dt0.100_U0.100_nu2.0e-05",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.1,
+        "U_inlet": 0.1,
+        "nu": 2e-05,
+        "Re": 1.5
+      },
+      "data_file": "laminar_L2.000_Db0.300_Dt0.100_U0.100_nu2.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.400_Dt0.047_U0.100_nu1.0e-06",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.4,
+        "D_tip": 0.04666666666666667,
+        "U_inlet": 0.1,
+        "nu": 1e-06,
+        "Re": 40.00000000000001
+      },
+      "data_file": "laminar_L1.000_Db0.400_Dt0.047_U0.100_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.400_Dt0.073_U0.010_nu1.0e-05",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.4,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.01,
+        "nu": 1e-05,
+        "Re": 0.4
+      },
+      "data_file": "laminar_L2.000_Db0.400_Dt0.073_U0.010_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.100_Dt0.047_U0.010_nu5.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.1,
+        "D_tip": 0.04666666666666667,
+        "U_inlet": 0.01,
+        "nu": 5e-06,
+        "Re": 0.2
+      },
+      "data_file": "laminar_L0.500_Db0.100_Dt0.047_U0.010_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.200_Dt0.073_U0.100_nu1.0e-06",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.2,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.1,
+        "nu": 1e-06,
+        "Re": 20.000000000000004
+      },
+      "data_file": "laminar_L1.000_Db0.200_Dt0.073_U0.100_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.400_Dt0.100_U0.001_nu1.0e-06",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.4,
+        "D_tip": 0.1,
+        "U_inlet": 0.001,
+        "nu": 1e-06,
+        "Re": 0.4000000000000001
+      },
+      "data_file": "laminar_L2.000_Db0.400_Dt0.100_U0.001_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.300_Dt0.073_U0.050_nu5.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.05,
+        "nu": 5e-06,
+        "Re": 3.0
+      },
+      "data_file": "laminar_L0.500_Db0.300_Dt0.073_U0.050_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.100_Dt0.100_U0.001_nu5.0e-06",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.1,
+        "D_tip": 0.1,
+        "U_inlet": 0.001,
+        "nu": 5e-06,
+        "Re": 0.02
+      },
+      "data_file": "laminar_L1.000_Db0.100_Dt0.100_U0.001_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.100_Dt0.100_U0.100_nu5.0e-06",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.1,
+        "D_tip": 0.1,
+        "U_inlet": 0.1,
+        "nu": 5e-06,
+        "Re": 2.0
+      },
+      "data_file": "laminar_L1.000_Db0.100_Dt0.100_U0.100_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.400_Dt0.100_U0.010_nu1.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.4,
+        "D_tip": 0.1,
+        "U_inlet": 0.01,
+        "nu": 1e-06,
+        "Re": 4.000000000000001
+      },
+      "data_file": "laminar_L0.500_Db0.400_Dt0.100_U0.010_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.200_Dt0.073_U0.001_nu1.0e-06",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.2,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.001,
+        "nu": 1e-06,
+        "Re": 0.20000000000000004
+      },
+      "data_file": "laminar_L1.000_Db0.200_Dt0.073_U0.001_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.400_Dt0.100_U0.100_nu1.0e-06",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.4,
+        "D_tip": 0.1,
+        "U_inlet": 0.1,
+        "nu": 1e-06,
+        "Re": 40.00000000000001
+      },
+      "data_file": "laminar_L2.000_Db0.400_Dt0.100_U0.100_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.200_Dt0.073_U0.050_nu1.0e-05",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.2,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.05,
+        "nu": 1e-05,
+        "Re": 1.0
+      },
+      "data_file": "laminar_L1.500_Db0.200_Dt0.073_U0.050_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.300_Dt0.100_U0.001_nu2.0e-05",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.1,
+        "U_inlet": 0.001,
+        "nu": 2e-05,
+        "Re": 0.015000000000000001
+      },
+      "data_file": "laminar_L2.000_Db0.300_Dt0.100_U0.001_nu2.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.200_Dt0.100_U0.010_nu1.0e-05",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.2,
+        "D_tip": 0.1,
+        "U_inlet": 0.01,
+        "nu": 1e-05,
+        "Re": 0.2
+      },
+      "data_file": "laminar_L1.000_Db0.200_Dt0.100_U0.010_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.400_Dt0.047_U0.001_nu1.0e-06",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.4,
+        "D_tip": 0.04666666666666667,
+        "U_inlet": 0.001,
+        "nu": 1e-06,
+        "Re": 0.4000000000000001
+      },
+      "data_file": "laminar_L1.000_Db0.400_Dt0.047_U0.001_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.400_Dt0.073_U0.001_nu1.0e-05",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.4,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.001,
+        "nu": 1e-05,
+        "Re": 0.04
+      },
+      "data_file": "laminar_L0.500_Db0.400_Dt0.073_U0.001_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.100_Dt0.100_U0.001_nu5.0e-06",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.1,
+        "D_tip": 0.1,
+        "U_inlet": 0.001,
+        "nu": 5e-06,
+        "Re": 0.02
+      },
+      "data_file": "laminar_L1.500_Db0.100_Dt0.100_U0.001_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.200_Dt0.073_U0.100_nu1.0e-06",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.2,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.1,
+        "nu": 1e-06,
+        "Re": 20.000000000000004
+      },
+      "data_file": "laminar_L1.500_Db0.200_Dt0.073_U0.100_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.400_Dt0.100_U0.050_nu1.0e-05",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.4,
+        "D_tip": 0.1,
+        "U_inlet": 0.05,
+        "nu": 1e-05,
+        "Re": 2.0
+      },
+      "data_file": "laminar_L2.000_Db0.400_Dt0.100_U0.050_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.400_Dt0.047_U0.100_nu1.0e-06",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.4,
+        "D_tip": 0.04666666666666667,
+        "U_inlet": 0.1,
+        "nu": 1e-06,
+        "Re": 40.00000000000001
+      },
+      "data_file": "laminar_L1.500_Db0.400_Dt0.047_U0.100_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.300_Dt0.100_U0.010_nu5.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.1,
+        "U_inlet": 0.01,
+        "nu": 5e-06,
+        "Re": 0.6000000000000001
+      },
+      "data_file": "laminar_L0.500_Db0.300_Dt0.100_U0.010_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.300_Dt0.100_U0.100_nu5.0e-06",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.1,
+        "U_inlet": 0.1,
+        "nu": 5e-06,
+        "Re": 6.0
+      },
+      "data_file": "laminar_L2.000_Db0.300_Dt0.100_U0.100_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.300_Dt0.100_U0.100_nu1.0e-06",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.1,
+        "U_inlet": 0.1,
+        "nu": 1e-06,
+        "Re": 30.000000000000007
+      },
+      "data_file": "laminar_L1.500_Db0.300_Dt0.100_U0.100_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.400_Dt0.047_U0.010_nu5.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.4,
+        "D_tip": 0.04666666666666667,
+        "U_inlet": 0.01,
+        "nu": 5e-06,
+        "Re": 0.8
+      },
+      "data_file": "laminar_L0.500_Db0.400_Dt0.047_U0.010_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.100_Dt0.047_U0.100_nu1.0e-06",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.1,
+        "D_tip": 0.04666666666666667,
+        "U_inlet": 0.1,
+        "nu": 1e-06,
+        "Re": 10.000000000000002
+      },
+      "data_file": "laminar_L1.000_Db0.100_Dt0.047_U0.100_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.100_Dt0.073_U0.100_nu1.0e-05",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.1,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.1,
+        "nu": 1e-05,
+        "Re": 1.0
+      },
+      "data_file": "laminar_L0.500_Db0.100_Dt0.073_U0.100_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.200_Dt0.100_U0.050_nu2.0e-05",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.2,
+        "D_tip": 0.1,
+        "U_inlet": 0.05,
+        "nu": 2e-05,
+        "Re": 0.5
+      },
+      "data_file": "laminar_L0.500_Db0.200_Dt0.100_U0.050_nu2.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.200_Dt0.073_U0.100_nu5.0e-06",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.2,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.1,
+        "nu": 5e-06,
+        "Re": 4.0
+      },
+      "data_file": "laminar_L2.000_Db0.200_Dt0.073_U0.100_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.400_Dt0.100_U0.001_nu5.0e-06",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.4,
+        "D_tip": 0.1,
+        "U_inlet": 0.001,
+        "nu": 5e-06,
+        "Re": 0.08
+      },
+      "data_file": "laminar_L1.000_Db0.400_Dt0.100_U0.001_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.200_Dt0.073_U0.010_nu5.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.2,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.01,
+        "nu": 5e-06,
+        "Re": 0.4
+      },
+      "data_file": "laminar_L0.500_Db0.200_Dt0.073_U0.010_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.100_Dt0.100_U0.001_nu1.0e-06",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.1,
+        "D_tip": 0.1,
+        "U_inlet": 0.001,
+        "nu": 1e-06,
+        "Re": 0.10000000000000002
+      },
+      "data_file": "laminar_L2.000_Db0.100_Dt0.100_U0.001_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.400_Dt0.100_U0.001_nu2.0e-05",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.4,
+        "D_tip": 0.1,
+        "U_inlet": 0.001,
+        "nu": 2e-05,
+        "Re": 0.02
+      },
+      "data_file": "laminar_L1.500_Db0.400_Dt0.100_U0.001_nu2.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.300_Dt0.100_U0.050_nu1.0e-05",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.1,
+        "U_inlet": 0.05,
+        "nu": 1e-05,
+        "Re": 1.5
+      },
+      "data_file": "laminar_L1.500_Db0.300_Dt0.100_U0.050_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.100_Dt0.047_U0.001_nu1.0e-06",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.1,
+        "D_tip": 0.04666666666666667,
+        "U_inlet": 0.001,
+        "nu": 1e-06,
+        "Re": 0.10000000000000002
+      },
+      "data_file": "laminar_L1.500_Db0.100_Dt0.047_U0.001_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.300_Dt0.100_U0.001_nu1.0e-06",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.1,
+        "U_inlet": 0.001,
+        "nu": 1e-06,
+        "Re": 0.30000000000000004
+      },
+      "data_file": "laminar_L1.000_Db0.300_Dt0.100_U0.001_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.100_Dt0.073_U0.050_nu1.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.1,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.05,
+        "nu": 1e-06,
+        "Re": 5.000000000000001
+      },
+      "data_file": "laminar_L0.500_Db0.100_Dt0.073_U0.050_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.300_Dt0.047_U0.010_nu1.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.04666666666666667,
+        "U_inlet": 0.01,
+        "nu": 1e-06,
+        "Re": 3.0000000000000004
+      },
+      "data_file": "laminar_L0.500_Db0.300_Dt0.047_U0.010_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.400_Dt0.100_U0.100_nu5.0e-06",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.4,
+        "D_tip": 0.1,
+        "U_inlet": 0.1,
+        "nu": 5e-06,
+        "Re": 8.0
+      },
+      "data_file": "laminar_L1.500_Db0.400_Dt0.100_U0.100_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.400_Dt0.100_U0.100_nu2.0e-05",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.4,
+        "D_tip": 0.1,
+        "U_inlet": 0.1,
+        "nu": 2e-05,
+        "Re": 2.0
+      },
+      "data_file": "laminar_L1.000_Db0.400_Dt0.100_U0.100_nu2.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.300_Dt0.047_U0.100_nu1.0e-06",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.04666666666666667,
+        "U_inlet": 0.1,
+        "nu": 1e-06,
+        "Re": 30.000000000000007
+      },
+      "data_file": "laminar_L2.000_Db0.300_Dt0.047_U0.100_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.300_Dt0.073_U0.010_nu1.0e-05",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.01,
+        "nu": 1e-05,
+        "Re": 0.30000000000000004
+      },
+      "data_file": "laminar_L1.000_Db0.300_Dt0.073_U0.010_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.300_Dt0.073_U0.100_nu1.0e-05",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.1,
+        "nu": 1e-05,
+        "Re": 3.0
+      },
+      "data_file": "laminar_L1.000_Db0.300_Dt0.073_U0.100_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.300_Dt0.047_U0.010_nu1.0e-06",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.04666666666666667,
+        "U_inlet": 0.01,
+        "nu": 1e-06,
+        "Re": 3.0000000000000004
+      },
+      "data_file": "laminar_L2.000_Db0.300_Dt0.047_U0.010_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.400_Dt0.100_U0.010_nu2.0e-05",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.4,
+        "D_tip": 0.1,
+        "U_inlet": 0.01,
+        "nu": 2e-05,
+        "Re": 0.2
+      },
+      "data_file": "laminar_L1.000_Db0.400_Dt0.100_U0.010_nu2.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.200_Dt0.047_U0.050_nu5.0e-06",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.2,
+        "D_tip": 0.04666666666666667,
+        "U_inlet": 0.05,
+        "nu": 5e-06,
+        "Re": 2.0
+      },
+      "data_file": "laminar_L1.000_Db0.200_Dt0.047_U0.050_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.300_Dt0.047_U0.100_nu1.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.04666666666666667,
+        "U_inlet": 0.1,
+        "nu": 1e-06,
+        "Re": 30.000000000000007
+      },
+      "data_file": "laminar_L0.500_Db0.300_Dt0.047_U0.100_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.400_Dt0.100_U0.010_nu5.0e-06",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.4,
+        "D_tip": 0.1,
+        "U_inlet": 0.01,
+        "nu": 5e-06,
+        "Re": 0.8
+      },
+      "data_file": "laminar_L1.500_Db0.400_Dt0.100_U0.010_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.400_Dt0.073_U0.050_nu5.0e-06",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.4,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.05,
+        "nu": 5e-06,
+        "Re": 4.0
+      },
+      "data_file": "laminar_L1.000_Db0.400_Dt0.073_U0.050_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.400_Dt0.020_U0.050_nu1.0e-06",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.4,
+        "D_tip": 0.02,
+        "U_inlet": 0.05,
+        "nu": 1e-06,
+        "Re": 20.000000000000004
+      },
+      "data_file": "laminar_L1.500_Db0.400_Dt0.020_U0.050_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.100_Dt0.073_U0.050_nu1.0e-06",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.1,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.05,
+        "nu": 1e-06,
+        "Re": 5.000000000000001
+      },
+      "data_file": "laminar_L2.000_Db0.100_Dt0.073_U0.050_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.300_Dt0.073_U0.050_nu1.0e-06",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.05,
+        "nu": 1e-06,
+        "Re": 15.000000000000004
+      },
+      "data_file": "laminar_L1.000_Db0.300_Dt0.073_U0.050_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.300_Dt0.073_U0.001_nu1.0e-05",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.001,
+        "nu": 1e-05,
+        "Re": 0.030000000000000002
+      },
+      "data_file": "laminar_L1.500_Db0.300_Dt0.073_U0.001_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.200_Dt0.073_U0.100_nu5.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.2,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.1,
+        "nu": 5e-06,
+        "Re": 4.0
+      },
+      "data_file": "laminar_L0.500_Db0.200_Dt0.073_U0.100_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.200_Dt0.073_U0.010_nu5.0e-06",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.2,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.01,
+        "nu": 5e-06,
+        "Re": 0.4
+      },
+      "data_file": "laminar_L2.000_Db0.200_Dt0.073_U0.010_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.100_Dt0.100_U0.001_nu1.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.1,
+        "D_tip": 0.1,
+        "U_inlet": 0.001,
+        "nu": 1e-06,
+        "Re": 0.10000000000000002
+      },
+      "data_file": "laminar_L0.500_Db0.100_Dt0.100_U0.001_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.100_Dt0.073_U0.010_nu1.0e-05",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.1,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.01,
+        "nu": 1e-05,
+        "Re": 0.1
+      },
+      "data_file": "laminar_L0.500_Db0.100_Dt0.073_U0.010_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.100_Dt0.047_U0.010_nu1.0e-06",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.1,
+        "D_tip": 0.04666666666666667,
+        "U_inlet": 0.01,
+        "nu": 1e-06,
+        "Re": 1.0000000000000002
+      },
+      "data_file": "laminar_L1.000_Db0.100_Dt0.047_U0.010_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.300_Dt0.100_U0.010_nu1.0e-06",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.1,
+        "U_inlet": 0.01,
+        "nu": 1e-06,
+        "Re": 3.0000000000000004
+      },
+      "data_file": "laminar_L1.500_Db0.300_Dt0.100_U0.010_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.400_Dt0.047_U0.100_nu5.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.4,
+        "D_tip": 0.04666666666666667,
+        "U_inlet": 0.1,
+        "nu": 5e-06,
+        "Re": 8.0
+      },
+      "data_file": "laminar_L0.500_Db0.400_Dt0.047_U0.100_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.300_Dt0.100_U0.010_nu5.0e-06",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.1,
+        "U_inlet": 0.01,
+        "nu": 5e-06,
+        "Re": 0.6000000000000001
+      },
+      "data_file": "laminar_L2.000_Db0.300_Dt0.100_U0.010_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.400_Dt0.047_U0.010_nu1.0e-06",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.4,
+        "D_tip": 0.04666666666666667,
+        "U_inlet": 0.01,
+        "nu": 1e-06,
+        "Re": 4.000000000000001
+      },
+      "data_file": "laminar_L1.500_Db0.400_Dt0.047_U0.010_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.200_Dt0.100_U0.001_nu1.0e-05",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.2,
+        "D_tip": 0.1,
+        "U_inlet": 0.001,
+        "nu": 1e-05,
+        "Re": 0.02
+      },
+      "data_file": "laminar_L1.500_Db0.200_Dt0.100_U0.001_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.300_Dt0.100_U0.100_nu5.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.1,
+        "U_inlet": 0.1,
+        "nu": 5e-06,
+        "Re": 6.0
+      },
+      "data_file": "laminar_L0.500_Db0.300_Dt0.100_U0.100_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.200_Dt0.100_U0.050_nu1.0e-06",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.2,
+        "D_tip": 0.1,
+        "U_inlet": 0.05,
+        "nu": 1e-06,
+        "Re": 10.000000000000002
+      },
+      "data_file": "laminar_L1.000_Db0.200_Dt0.100_U0.050_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.200_Dt0.073_U0.010_nu1.0e-06",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.2,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.01,
+        "nu": 1e-06,
+        "Re": 2.0000000000000004
+      },
+      "data_file": "laminar_L1.500_Db0.200_Dt0.073_U0.010_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.300_Dt0.020_U0.050_nu1.0e-06",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.02,
+        "U_inlet": 0.05,
+        "nu": 1e-06,
+        "Re": 15.000000000000004
+      },
+      "data_file": "laminar_L2.000_Db0.300_Dt0.020_U0.050_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.400_Dt0.100_U0.050_nu1.0e-05",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.4,
+        "D_tip": 0.1,
+        "U_inlet": 0.05,
+        "nu": 1e-05,
+        "Re": 2.0
+      },
+      "data_file": "laminar_L0.500_Db0.400_Dt0.100_U0.050_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.100_Dt0.073_U0.050_nu5.0e-06",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.1,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.05,
+        "nu": 5e-06,
+        "Re": 1.0
+      },
+      "data_file": "laminar_L1.500_Db0.100_Dt0.073_U0.050_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.300_Dt0.100_U0.001_nu2.0e-05",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.1,
+        "U_inlet": 0.001,
+        "nu": 2e-05,
+        "Re": 0.015000000000000001
+      },
+      "data_file": "laminar_L0.500_Db0.300_Dt0.100_U0.001_nu2.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.100_Dt0.047_U0.001_nu5.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.1,
+        "D_tip": 0.04666666666666667,
+        "U_inlet": 0.001,
+        "nu": 5e-06,
+        "Re": 0.02
+      },
+      "data_file": "laminar_L0.500_Db0.100_Dt0.047_U0.001_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.200_Dt0.100_U0.100_nu1.0e-05",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.2,
+        "D_tip": 0.1,
+        "U_inlet": 0.1,
+        "nu": 1e-05,
+        "Re": 2.0
+      },
+      "data_file": "laminar_L1.000_Db0.200_Dt0.100_U0.100_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.400_Dt0.100_U0.010_nu1.0e-06",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.4,
+        "D_tip": 0.1,
+        "U_inlet": 0.01,
+        "nu": 1e-06,
+        "Re": 4.000000000000001
+      },
+      "data_file": "laminar_L2.000_Db0.400_Dt0.100_U0.010_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.400_Dt0.100_U0.100_nu1.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.4,
+        "D_tip": 0.1,
+        "U_inlet": 0.1,
+        "nu": 1e-06,
+        "Re": 40.00000000000001
+      },
+      "data_file": "laminar_L0.500_Db0.400_Dt0.100_U0.100_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.100_Dt0.100_U0.010_nu5.0e-06",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.1,
+        "D_tip": 0.1,
+        "U_inlet": 0.01,
+        "nu": 5e-06,
+        "Re": 0.2
+      },
+      "data_file": "laminar_L1.000_Db0.100_Dt0.100_U0.010_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.300_Dt0.073_U0.001_nu1.0e-05",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.001,
+        "nu": 1e-05,
+        "Re": 0.030000000000000002
+      },
+      "data_file": "laminar_L2.000_Db0.300_Dt0.073_U0.001_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.200_Dt0.073_U0.010_nu5.0e-06",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.2,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.01,
+        "nu": 5e-06,
+        "Re": 0.4
+      },
+      "data_file": "laminar_L1.500_Db0.200_Dt0.073_U0.010_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.400_Dt0.100_U0.001_nu2.0e-05",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.4,
+        "D_tip": 0.1,
+        "U_inlet": 0.001,
+        "nu": 2e-05,
+        "Re": 0.02
+      },
+      "data_file": "laminar_L0.500_Db0.400_Dt0.100_U0.001_nu2.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.300_Dt0.100_U0.100_nu1.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.1,
+        "U_inlet": 0.1,
+        "nu": 1e-06,
+        "Re": 30.000000000000007
+      },
+      "data_file": "laminar_L0.500_Db0.300_Dt0.100_U0.100_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.200_Dt0.100_U0.050_nu5.0e-06",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.2,
+        "D_tip": 0.1,
+        "U_inlet": 0.05,
+        "nu": 5e-06,
+        "Re": 2.0
+      },
+      "data_file": "laminar_L1.000_Db0.200_Dt0.100_U0.050_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.100_Dt0.073_U0.100_nu1.0e-05",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.1,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.1,
+        "nu": 1e-05,
+        "Re": 1.0
+      },
+      "data_file": "laminar_L1.500_Db0.100_Dt0.073_U0.100_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.300_Dt0.100_U0.010_nu1.0e-06",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.1,
+        "U_inlet": 0.01,
+        "nu": 1e-06,
+        "Re": 3.0000000000000004
+      },
+      "data_file": "laminar_L2.000_Db0.300_Dt0.100_U0.010_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.400_Dt0.100_U0.100_nu5.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.4,
+        "D_tip": 0.1,
+        "U_inlet": 0.1,
+        "nu": 5e-06,
+        "Re": 8.0
+      },
+      "data_file": "laminar_L0.500_Db0.400_Dt0.100_U0.100_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.300_Dt0.047_U0.010_nu1.0e-06",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.04666666666666667,
+        "U_inlet": 0.01,
+        "nu": 1e-06,
+        "Re": 3.0000000000000004
+      },
+      "data_file": "laminar_L1.500_Db0.300_Dt0.047_U0.010_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.100_Dt0.100_U0.010_nu1.0e-06",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.1,
+        "D_tip": 0.1,
+        "U_inlet": 0.01,
+        "nu": 1e-06,
+        "Re": 1.0000000000000002
+      },
+      "data_file": "laminar_L1.000_Db0.100_Dt0.100_U0.010_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.400_Dt0.100_U0.010_nu5.0e-06",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.4,
+        "D_tip": 0.1,
+        "U_inlet": 0.01,
+        "nu": 5e-06,
+        "Re": 0.8
+      },
+      "data_file": "laminar_L2.000_Db0.400_Dt0.100_U0.010_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.300_Dt0.100_U0.050_nu1.0e-05",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.1,
+        "U_inlet": 0.05,
+        "nu": 1e-05,
+        "Re": 1.5
+      },
+      "data_file": "laminar_L0.500_Db0.300_Dt0.100_U0.050_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.100_Dt0.047_U0.001_nu1.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.1,
+        "D_tip": 0.04666666666666667,
+        "U_inlet": 0.001,
+        "nu": 1e-06,
+        "Re": 0.10000000000000002
+      },
+      "data_file": "laminar_L0.500_Db0.100_Dt0.047_U0.001_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.100_Dt0.073_U0.050_nu1.0e-06",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.1,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.05,
+        "nu": 1e-06,
+        "Re": 5.000000000000001
+      },
+      "data_file": "laminar_L1.500_Db0.100_Dt0.073_U0.050_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.400_Dt0.020_U0.050_nu1.0e-06",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.4,
+        "D_tip": 0.02,
+        "U_inlet": 0.05,
+        "nu": 1e-06,
+        "Re": 20.000000000000004
+      },
+      "data_file": "laminar_L2.000_Db0.400_Dt0.020_U0.050_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.100_Dt0.073_U0.050_nu5.0e-06",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.1,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.05,
+        "nu": 5e-06,
+        "Re": 1.0
+      },
+      "data_file": "laminar_L2.000_Db0.100_Dt0.073_U0.050_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.400_Dt0.073_U0.050_nu1.0e-06",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.4,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.05,
+        "nu": 1e-06,
+        "Re": 20.000000000000004
+      },
+      "data_file": "laminar_L1.000_Db0.400_Dt0.073_U0.050_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.400_Dt0.073_U0.001_nu1.0e-05",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.4,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.001,
+        "nu": 1e-05,
+        "Re": 0.04
+      },
+      "data_file": "laminar_L1.500_Db0.400_Dt0.073_U0.001_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.200_Dt0.047_U0.050_nu1.0e-06",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.2,
+        "D_tip": 0.04666666666666667,
+        "U_inlet": 0.05,
+        "nu": 1e-06,
+        "Re": 10.000000000000002
+      },
+      "data_file": "laminar_L1.000_Db0.200_Dt0.047_U0.050_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.300_Dt0.047_U0.100_nu5.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.04666666666666667,
+        "U_inlet": 0.1,
+        "nu": 5e-06,
+        "Re": 6.0
+      },
+      "data_file": "laminar_L0.500_Db0.300_Dt0.047_U0.100_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.400_Dt0.100_U0.010_nu1.0e-06",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.4,
+        "D_tip": 0.1,
+        "U_inlet": 0.01,
+        "nu": 1e-06,
+        "Re": 4.000000000000001
+      },
+      "data_file": "laminar_L1.500_Db0.400_Dt0.100_U0.010_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.100_Dt0.100_U0.100_nu2.0e-05",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.1,
+        "D_tip": 0.1,
+        "U_inlet": 0.1,
+        "nu": 2e-05,
+        "Re": 0.5
+      },
+      "data_file": "laminar_L0.500_Db0.100_Dt0.100_U0.100_nu2.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.200_Dt0.073_U0.050_nu1.0e-05",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.2,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.05,
+        "nu": 1e-05,
+        "Re": 1.0
+      },
+      "data_file": "laminar_L0.500_Db0.200_Dt0.073_U0.050_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.300_Dt0.100_U0.010_nu5.0e-06",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.1,
+        "U_inlet": 0.01,
+        "nu": 5e-06,
+        "Re": 0.6000000000000001
+      },
+      "data_file": "laminar_L1.500_Db0.300_Dt0.100_U0.010_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.400_Dt0.047_U0.100_nu1.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.4,
+        "D_tip": 0.04666666666666667,
+        "U_inlet": 0.1,
+        "nu": 1e-06,
+        "Re": 40.00000000000001
+      },
+      "data_file": "laminar_L0.500_Db0.400_Dt0.047_U0.100_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.400_Dt0.073_U0.100_nu1.0e-05",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.4,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.1,
+        "nu": 1e-05,
+        "Re": 4.0
+      },
+      "data_file": "laminar_L1.000_Db0.400_Dt0.073_U0.100_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.200_Dt0.100_U0.001_nu1.0e-05",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.2,
+        "D_tip": 0.1,
+        "U_inlet": 0.001,
+        "nu": 1e-05,
+        "Re": 0.02
+      },
+      "data_file": "laminar_L2.000_Db0.200_Dt0.100_U0.001_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.400_Dt0.047_U0.010_nu1.0e-06",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.4,
+        "D_tip": 0.04666666666666667,
+        "U_inlet": 0.01,
+        "nu": 1e-06,
+        "Re": 4.000000000000001
+      },
+      "data_file": "laminar_L2.000_Db0.400_Dt0.047_U0.010_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.300_Dt0.100_U0.010_nu2.0e-05",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.1,
+        "U_inlet": 0.01,
+        "nu": 2e-05,
+        "Re": 0.15000000000000002
+      },
+      "data_file": "laminar_L1.000_Db0.300_Dt0.100_U0.010_nu2.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.200_Dt0.073_U0.010_nu1.0e-06",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.2,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.01,
+        "nu": 1e-06,
+        "Re": 2.0000000000000004
+      },
+      "data_file": "laminar_L2.000_Db0.200_Dt0.073_U0.010_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.100_Dt0.100_U0.001_nu5.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.1,
+        "D_tip": 0.1,
+        "U_inlet": 0.001,
+        "nu": 5e-06,
+        "Re": 0.02
+      },
+      "data_file": "laminar_L0.500_Db0.100_Dt0.100_U0.001_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.300_Dt0.073_U0.050_nu5.0e-06",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.05,
+        "nu": 5e-06,
+        "Re": 3.0
+      },
+      "data_file": "laminar_L1.000_Db0.300_Dt0.073_U0.050_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.200_Dt0.073_U0.100_nu1.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.2,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.1,
+        "nu": 1e-06,
+        "Re": 20.000000000000004
+      },
+      "data_file": "laminar_L0.500_Db0.200_Dt0.073_U0.100_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.200_Dt0.073_U0.010_nu1.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.2,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.01,
+        "nu": 1e-06,
+        "Re": 2.0000000000000004
+      },
+      "data_file": "laminar_L0.500_Db0.200_Dt0.073_U0.010_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.100_Dt0.100_U0.001_nu5.0e-06",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.1,
+        "D_tip": 0.1,
+        "U_inlet": 0.001,
+        "nu": 5e-06,
+        "Re": 0.02
+      },
+      "data_file": "laminar_L2.000_Db0.100_Dt0.100_U0.001_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.400_Dt0.100_U0.050_nu1.0e-05",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.4,
+        "D_tip": 0.1,
+        "U_inlet": 0.05,
+        "nu": 1e-05,
+        "Re": 2.0
+      },
+      "data_file": "laminar_L1.500_Db0.400_Dt0.100_U0.050_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.200_Dt0.073_U0.100_nu1.0e-06",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.2,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.1,
+        "nu": 1e-06,
+        "Re": 20.000000000000004
+      },
+      "data_file": "laminar_L2.000_Db0.200_Dt0.073_U0.100_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.400_Dt0.100_U0.001_nu1.0e-06",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.4,
+        "D_tip": 0.1,
+        "U_inlet": 0.001,
+        "nu": 1e-06,
+        "Re": 0.4000000000000001
+      },
+      "data_file": "laminar_L1.000_Db0.400_Dt0.100_U0.001_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.300_Dt0.100_U0.100_nu2.0e-05",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.1,
+        "U_inlet": 0.1,
+        "nu": 2e-05,
+        "Re": 1.5
+      },
+      "data_file": "laminar_L1.000_Db0.300_Dt0.100_U0.100_nu2.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.400_Dt0.047_U0.100_nu1.0e-06",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.4,
+        "D_tip": 0.04666666666666667,
+        "U_inlet": 0.1,
+        "nu": 1e-06,
+        "Re": 40.00000000000001
+      },
+      "data_file": "laminar_L2.000_Db0.400_Dt0.047_U0.100_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.400_Dt0.073_U0.010_nu1.0e-05",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.4,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.01,
+        "nu": 1e-05,
+        "Re": 0.4
+      },
+      "data_file": "laminar_L1.000_Db0.400_Dt0.073_U0.010_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.300_Dt0.100_U0.100_nu5.0e-06",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.1,
+        "U_inlet": 0.1,
+        "nu": 5e-06,
+        "Re": 6.0
+      },
+      "data_file": "laminar_L1.500_Db0.300_Dt0.100_U0.100_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.400_Dt0.047_U0.010_nu1.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.4,
+        "D_tip": 0.04666666666666667,
+        "U_inlet": 0.01,
+        "nu": 1e-06,
+        "Re": 4.000000000000001
+      },
+      "data_file": "laminar_L0.500_Db0.400_Dt0.047_U0.010_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.200_Dt0.100_U0.001_nu1.0e-05",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.2,
+        "D_tip": 0.1,
+        "U_inlet": 0.001,
+        "nu": 1e-05,
+        "Re": 0.02
+      },
+      "data_file": "laminar_L0.500_Db0.200_Dt0.100_U0.001_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.100_Dt0.100_U0.010_nu2.0e-05",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.1,
+        "D_tip": 0.1,
+        "U_inlet": 0.01,
+        "nu": 2e-05,
+        "Re": 0.05
+      },
+      "data_file": "laminar_L0.500_Db0.100_Dt0.100_U0.010_nu2.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.300_Dt0.047_U0.010_nu5.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.04666666666666667,
+        "U_inlet": 0.01,
+        "nu": 5e-06,
+        "Re": 0.6000000000000001
+      },
+      "data_file": "laminar_L0.500_Db0.300_Dt0.047_U0.010_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.400_Dt0.100_U0.100_nu1.0e-06",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.4,
+        "D_tip": 0.1,
+        "U_inlet": 0.1,
+        "nu": 1e-06,
+        "Re": 40.00000000000001
+      },
+      "data_file": "laminar_L1.500_Db0.400_Dt0.100_U0.100_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.100_Dt0.073_U0.050_nu5.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.1,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.05,
+        "nu": 5e-06,
+        "Re": 1.0
+      },
+      "data_file": "laminar_L0.500_Db0.100_Dt0.073_U0.050_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.300_Dt0.100_U0.001_nu2.0e-05",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.1,
+        "U_inlet": 0.001,
+        "nu": 2e-05,
+        "Re": 0.015000000000000001
+      },
+      "data_file": "laminar_L1.500_Db0.300_Dt0.100_U0.001_nu2.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.300_Dt0.100_U0.001_nu5.0e-06",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.1,
+        "U_inlet": 0.001,
+        "nu": 5e-06,
+        "Re": 0.060000000000000005
+      },
+      "data_file": "laminar_L1.000_Db0.300_Dt0.100_U0.001_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.300_Dt0.100_U0.050_nu1.0e-05",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.1,
+        "U_inlet": 0.05,
+        "nu": 1e-05,
+        "Re": 1.5
+      },
+      "data_file": "laminar_L2.000_Db0.300_Dt0.100_U0.050_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.100_Dt0.047_U0.001_nu1.0e-06",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.1,
+        "D_tip": 0.04666666666666667,
+        "U_inlet": 0.001,
+        "nu": 1e-06,
+        "Re": 0.10000000000000002
+      },
+      "data_file": "laminar_L2.000_Db0.100_Dt0.047_U0.001_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.400_Dt0.020_U0.050_nu1.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.4,
+        "D_tip": 0.02,
+        "U_inlet": 0.05,
+        "nu": 1e-06,
+        "Re": 20.000000000000004
+      },
+      "data_file": "laminar_L0.500_Db0.400_Dt0.020_U0.050_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.200_Dt0.073_U0.001_nu5.0e-06",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.2,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.001,
+        "nu": 5e-06,
+        "Re": 0.04
+      },
+      "data_file": "laminar_L1.000_Db0.200_Dt0.073_U0.001_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.400_Dt0.100_U0.100_nu5.0e-06",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.4,
+        "D_tip": 0.1,
+        "U_inlet": 0.1,
+        "nu": 5e-06,
+        "Re": 8.0
+      },
+      "data_file": "laminar_L2.000_Db0.400_Dt0.100_U0.100_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.100_Dt0.100_U0.100_nu1.0e-06",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.1,
+        "D_tip": 0.1,
+        "U_inlet": 0.1,
+        "nu": 1e-06,
+        "Re": 10.000000000000002
+      },
+      "data_file": "laminar_L1.000_Db0.100_Dt0.100_U0.100_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.400_Dt0.100_U0.010_nu5.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.4,
+        "D_tip": 0.1,
+        "U_inlet": 0.01,
+        "nu": 5e-06,
+        "Re": 0.8
+      },
+      "data_file": "laminar_L0.500_Db0.400_Dt0.100_U0.010_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.300_Dt0.047_U0.100_nu1.0e-06",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.04666666666666667,
+        "U_inlet": 0.1,
+        "nu": 1e-06,
+        "Re": 30.000000000000007
+      },
+      "data_file": "laminar_L1.500_Db0.300_Dt0.047_U0.100_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.100_Dt0.073_U0.010_nu1.0e-05",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.1,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.01,
+        "nu": 1e-05,
+        "Re": 0.1
+      },
+      "data_file": "laminar_L1.500_Db0.100_Dt0.073_U0.010_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.300_Dt0.100_U0.100_nu1.0e-06",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.1,
+        "U_inlet": 0.1,
+        "nu": 1e-06,
+        "Re": 30.000000000000007
+      },
+      "data_file": "laminar_L2.000_Db0.300_Dt0.100_U0.100_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.300_Dt0.100_U0.010_nu1.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.1,
+        "U_inlet": 0.01,
+        "nu": 1e-06,
+        "Re": 3.0000000000000004
+      },
+      "data_file": "laminar_L0.500_Db0.300_Dt0.100_U0.010_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.200_Dt0.073_U0.100_nu5.0e-06",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.2,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.1,
+        "nu": 5e-06,
+        "Re": 4.0
+      },
+      "data_file": "laminar_L1.500_Db0.200_Dt0.073_U0.100_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.300_Dt0.073_U0.001_nu1.0e-05",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.001,
+        "nu": 1e-05,
+        "Re": 0.030000000000000002
+      },
+      "data_file": "laminar_L0.500_Db0.300_Dt0.073_U0.001_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.400_Dt0.100_U0.001_nu2.0e-05",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.4,
+        "D_tip": 0.1,
+        "U_inlet": 0.001,
+        "nu": 2e-05,
+        "Re": 0.02
+      },
+      "data_file": "laminar_L2.000_Db0.400_Dt0.100_U0.001_nu2.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.300_Dt0.047_U0.001_nu1.0e-06",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.04666666666666667,
+        "U_inlet": 0.001,
+        "nu": 1e-06,
+        "Re": 0.30000000000000004
+      },
+      "data_file": "laminar_L1.000_Db0.300_Dt0.047_U0.001_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.100_Dt0.100_U0.050_nu1.0e-05",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.1,
+        "D_tip": 0.1,
+        "U_inlet": 0.05,
+        "nu": 1e-05,
+        "Re": 0.5
+      },
+      "data_file": "laminar_L1.000_Db0.100_Dt0.100_U0.050_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.100_Dt0.100_U0.001_nu1.0e-06",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.1,
+        "D_tip": 0.1,
+        "U_inlet": 0.001,
+        "nu": 1e-06,
+        "Re": 0.10000000000000002
+      },
+      "data_file": "laminar_L1.500_Db0.100_Dt0.100_U0.001_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.200_Dt0.047_U0.010_nu1.0e-06",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.2,
+        "D_tip": 0.04666666666666667,
+        "U_inlet": 0.01,
+        "nu": 1e-06,
+        "Re": 2.0000000000000004
+      },
+      "data_file": "laminar_L1.500_Db0.200_Dt0.047_U0.010_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.400_Dt0.100_U0.001_nu1.0e-05",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.4,
+        "D_tip": 0.1,
+        "U_inlet": 0.001,
+        "nu": 1e-05,
+        "Re": 0.04
+      },
+      "data_file": "laminar_L1.500_Db0.400_Dt0.100_U0.001_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.400_Dt0.100_U0.050_nu1.0e-06",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.4,
+        "D_tip": 0.1,
+        "U_inlet": 0.05,
+        "nu": 1e-06,
+        "Re": 20.000000000000004
+      },
+      "data_file": "laminar_L1.000_Db0.400_Dt0.100_U0.050_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.100_Dt0.100_U0.050_nu5.0e-06",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.1,
+        "D_tip": 0.1,
+        "U_inlet": 0.05,
+        "nu": 5e-06,
+        "Re": 1.0
+      },
+      "data_file": "laminar_L2.000_Db0.100_Dt0.100_U0.050_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.200_Dt0.100_U0.050_nu1.0e-05",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.2,
+        "D_tip": 0.1,
+        "U_inlet": 0.05,
+        "nu": 1e-05,
+        "Re": 1.0
+      },
+      "data_file": "laminar_L0.500_Db0.200_Dt0.100_U0.050_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.400_Dt0.073_U0.010_nu1.0e-06",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.4,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.01,
+        "nu": 1e-06,
+        "Re": 4.000000000000001
+      },
+      "data_file": "laminar_L1.500_Db0.400_Dt0.073_U0.010_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.300_Dt0.073_U0.010_nu2.0e-05",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.01,
+        "nu": 2e-05,
+        "Re": 0.15000000000000002
+      },
+      "data_file": "laminar_L1.000_Db0.300_Dt0.073_U0.010_nu2.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.400_Dt0.100_U0.100_nu1.0e-05",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.4,
+        "D_tip": 0.1,
+        "U_inlet": 0.1,
+        "nu": 1e-05,
+        "Re": 4.0
+      },
+      "data_file": "laminar_L1.000_Db0.400_Dt0.100_U0.100_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.300_Dt0.073_U0.010_nu5.0e-06",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.01,
+        "nu": 5e-06,
+        "Re": 0.6000000000000001
+      },
+      "data_file": "laminar_L1.500_Db0.300_Dt0.073_U0.010_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.200_Dt0.100_U0.100_nu1.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.2,
+        "D_tip": 0.1,
+        "U_inlet": 0.1,
+        "nu": 1e-06,
+        "Re": 20.000000000000004
+      },
+      "data_file": "laminar_L0.500_Db0.200_Dt0.100_U0.100_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.300_Dt0.100_U0.050_nu5.0e-06",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.1,
+        "U_inlet": 0.05,
+        "nu": 5e-06,
+        "Re": 3.0
+      },
+      "data_file": "laminar_L1.000_Db0.300_Dt0.100_U0.050_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.200_Dt0.100_U0.010_nu1.0e-06",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.2,
+        "D_tip": 0.1,
+        "U_inlet": 0.01,
+        "nu": 1e-06,
+        "Re": 2.0000000000000004
+      },
+      "data_file": "laminar_L2.000_Db0.200_Dt0.100_U0.010_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.100_Dt0.073_U0.001_nu5.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.1,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.001,
+        "nu": 5e-06,
+        "Re": 0.02
+      },
+      "data_file": "laminar_L0.500_Db0.100_Dt0.073_U0.001_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.300_Dt0.100_U0.050_nu2.0e-05",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.1,
+        "U_inlet": 0.05,
+        "nu": 2e-05,
+        "Re": 0.75
+      },
+      "data_file": "laminar_L1.500_Db0.300_Dt0.100_U0.050_nu2.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.400_Dt0.020_U0.001_nu1.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.4,
+        "D_tip": 0.02,
+        "U_inlet": 0.001,
+        "nu": 1e-06,
+        "Re": 0.4000000000000001
+      },
+      "data_file": "laminar_L0.500_Db0.400_Dt0.020_U0.001_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.200_Dt0.100_U0.010_nu5.0e-06",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.2,
+        "D_tip": 0.1,
+        "U_inlet": 0.01,
+        "nu": 5e-06,
+        "Re": 0.4
+      },
+      "data_file": "laminar_L1.500_Db0.200_Dt0.100_U0.010_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.200_Dt0.100_U0.010_nu2.0e-05",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.2,
+        "D_tip": 0.1,
+        "U_inlet": 0.01,
+        "nu": 2e-05,
+        "Re": 0.1
+      },
+      "data_file": "laminar_L1.000_Db0.200_Dt0.100_U0.010_nu2.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.100_Dt0.047_U0.050_nu1.0e-06",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.1,
+        "D_tip": 0.04666666666666667,
+        "U_inlet": 0.05,
+        "nu": 1e-06,
+        "Re": 5.000000000000001
+      },
+      "data_file": "laminar_L2.000_Db0.100_Dt0.047_U0.050_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.300_Dt0.100_U0.001_nu1.0e-05",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.1,
+        "U_inlet": 0.001,
+        "nu": 1e-05,
+        "Re": 0.030000000000000002
+      },
+      "data_file": "laminar_L2.000_Db0.300_Dt0.100_U0.001_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.300_Dt0.073_U0.010_nu1.0e-06",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.01,
+        "nu": 1e-06,
+        "Re": 3.0000000000000004
+      },
+      "data_file": "laminar_L2.000_Db0.300_Dt0.073_U0.010_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.100_Dt0.100_U0.100_nu1.0e-05",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.1,
+        "D_tip": 0.1,
+        "U_inlet": 0.1,
+        "nu": 1e-05,
+        "Re": 1.0
+      },
+      "data_file": "laminar_L1.500_Db0.100_Dt0.100_U0.100_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.200_Dt0.073_U0.050_nu5.0e-06",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.2,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.05,
+        "nu": 5e-06,
+        "Re": 2.0
+      },
+      "data_file": "laminar_L1.000_Db0.200_Dt0.073_U0.050_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.300_Dt0.073_U0.100_nu1.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.1,
+        "nu": 1e-06,
+        "Re": 30.000000000000007
+      },
+      "data_file": "laminar_L0.500_Db0.300_Dt0.073_U0.100_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.400_Dt0.073_U0.010_nu5.0e-06",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.4,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.01,
+        "nu": 5e-06,
+        "Re": 0.8
+      },
+      "data_file": "laminar_L2.000_Db0.400_Dt0.073_U0.010_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.100_Dt0.073_U0.010_nu1.0e-06",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.1,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.01,
+        "nu": 1e-06,
+        "Re": 1.0000000000000002
+      },
+      "data_file": "laminar_L1.000_Db0.100_Dt0.073_U0.010_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.400_Dt0.073_U0.100_nu5.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.4,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.1,
+        "nu": 5e-06,
+        "Re": 8.0
+      },
+      "data_file": "laminar_L0.500_Db0.400_Dt0.073_U0.100_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.100_Dt0.100_U0.001_nu1.0e-05",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.1,
+        "D_tip": 0.1,
+        "U_inlet": 0.001,
+        "nu": 1e-05,
+        "Re": 0.01
+      },
+      "data_file": "laminar_L1.000_Db0.100_Dt0.100_U0.001_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.300_Dt0.047_U0.050_nu1.0e-06",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.04666666666666667,
+        "U_inlet": 0.05,
+        "nu": 1e-06,
+        "Re": 15.000000000000004
+      },
+      "data_file": "laminar_L1.000_Db0.300_Dt0.047_U0.050_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.100_Dt0.100_U0.050_nu1.0e-06",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.1,
+        "D_tip": 0.1,
+        "U_inlet": 0.05,
+        "nu": 1e-06,
+        "Re": 5.000000000000001
+      },
+      "data_file": "laminar_L1.500_Db0.100_Dt0.100_U0.050_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.200_Dt0.047_U0.100_nu5.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.2,
+        "D_tip": 0.04666666666666667,
+        "U_inlet": 0.1,
+        "nu": 5e-06,
+        "Re": 4.0
+      },
+      "data_file": "laminar_L0.500_Db0.200_Dt0.047_U0.100_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.300_Dt0.073_U0.050_nu1.0e-05",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.05,
+        "nu": 1e-05,
+        "Re": 1.5
+      },
+      "data_file": "laminar_L0.500_Db0.300_Dt0.073_U0.050_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.400_Dt0.100_U0.050_nu2.0e-05",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.4,
+        "D_tip": 0.1,
+        "U_inlet": 0.05,
+        "nu": 2e-05,
+        "Re": 1.0
+      },
+      "data_file": "laminar_L0.500_Db0.400_Dt0.100_U0.050_nu2.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.300_Dt0.073_U0.050_nu1.0e-05",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.05,
+        "nu": 1e-05,
+        "Re": 1.5
+      },
+      "data_file": "laminar_L2.000_Db0.300_Dt0.073_U0.050_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.200_Dt0.047_U0.010_nu5.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.2,
+        "D_tip": 0.04666666666666667,
+        "U_inlet": 0.01,
+        "nu": 5e-06,
+        "Re": 0.4
+      },
+      "data_file": "laminar_L0.500_Db0.200_Dt0.047_U0.010_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.400_Dt0.073_U0.010_nu5.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.4,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.01,
+        "nu": 5e-06,
+        "Re": 0.8
+      },
+      "data_file": "laminar_L0.500_Db0.400_Dt0.073_U0.010_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.200_Dt0.100_U0.001_nu2.0e-05",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.2,
+        "D_tip": 0.1,
+        "U_inlet": 0.001,
+        "nu": 2e-05,
+        "Re": 0.01
+      },
+      "data_file": "laminar_L1.500_Db0.200_Dt0.100_U0.001_nu2.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.100_Dt0.073_U0.100_nu1.0e-06",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.1,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.1,
+        "nu": 1e-06,
+        "Re": 10.000000000000002
+      },
+      "data_file": "laminar_L1.000_Db0.100_Dt0.073_U0.100_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.400_Dt0.073_U0.100_nu5.0e-06",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.4,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.1,
+        "nu": 5e-06,
+        "Re": 8.0
+      },
+      "data_file": "laminar_L2.000_Db0.400_Dt0.073_U0.100_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.200_Dt0.100_U0.001_nu5.0e-06",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.2,
+        "D_tip": 0.1,
+        "U_inlet": 0.001,
+        "nu": 5e-06,
+        "Re": 0.04
+      },
+      "data_file": "laminar_L1.000_Db0.200_Dt0.100_U0.001_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.300_Dt0.073_U0.010_nu1.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.01,
+        "nu": 1e-06,
+        "Re": 3.0000000000000004
+      },
+      "data_file": "laminar_L0.500_Db0.300_Dt0.073_U0.010_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.300_Dt0.073_U0.100_nu1.0e-06",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.1,
+        "nu": 1e-06,
+        "Re": 30.000000000000007
+      },
+      "data_file": "laminar_L2.000_Db0.300_Dt0.073_U0.100_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.100_Dt0.100_U0.010_nu1.0e-05",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.1,
+        "D_tip": 0.1,
+        "U_inlet": 0.01,
+        "nu": 1e-05,
+        "Re": 0.1
+      },
+      "data_file": "laminar_L1.500_Db0.100_Dt0.100_U0.010_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.200_Dt0.100_U0.100_nu2.0e-05",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.2,
+        "D_tip": 0.1,
+        "U_inlet": 0.1,
+        "nu": 2e-05,
+        "Re": 1.0
+      },
+      "data_file": "laminar_L1.000_Db0.200_Dt0.100_U0.100_nu2.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.100_Dt0.073_U0.001_nu1.0e-06",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.1,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.001,
+        "nu": 1e-06,
+        "Re": 0.10000000000000002
+      },
+      "data_file": "laminar_L1.500_Db0.100_Dt0.073_U0.001_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.400_Dt0.020_U0.001_nu1.0e-06",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.4,
+        "D_tip": 0.02,
+        "U_inlet": 0.001,
+        "nu": 1e-06,
+        "Re": 0.4000000000000001
+      },
+      "data_file": "laminar_L2.000_Db0.400_Dt0.020_U0.001_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.100_Dt0.047_U0.050_nu1.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.1,
+        "D_tip": 0.04666666666666667,
+        "U_inlet": 0.05,
+        "nu": 1e-06,
+        "Re": 5.000000000000001
+      },
+      "data_file": "laminar_L0.500_Db0.100_Dt0.047_U0.050_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.300_Dt0.100_U0.001_nu1.0e-05",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.1,
+        "U_inlet": 0.001,
+        "nu": 1e-05,
+        "Re": 0.030000000000000002
+      },
+      "data_file": "laminar_L0.500_Db0.300_Dt0.100_U0.001_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.200_Dt0.100_U0.100_nu5.0e-06",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.2,
+        "D_tip": 0.1,
+        "U_inlet": 0.1,
+        "nu": 5e-06,
+        "Re": 4.0
+      },
+      "data_file": "laminar_L1.500_Db0.200_Dt0.100_U0.100_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.400_Dt0.073_U0.001_nu1.0e-06",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.4,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.001,
+        "nu": 1e-06,
+        "Re": 0.4000000000000001
+      },
+      "data_file": "laminar_L1.000_Db0.400_Dt0.073_U0.001_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.200_Dt0.100_U0.100_nu1.0e-06",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.2,
+        "D_tip": 0.1,
+        "U_inlet": 0.1,
+        "nu": 1e-06,
+        "Re": 20.000000000000004
+      },
+      "data_file": "laminar_L2.000_Db0.200_Dt0.100_U0.100_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.400_Dt0.073_U0.050_nu1.0e-05",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.4,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.05,
+        "nu": 1e-05,
+        "Re": 2.0
+      },
+      "data_file": "laminar_L1.500_Db0.400_Dt0.073_U0.050_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.200_Dt0.100_U0.010_nu1.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.2,
+        "D_tip": 0.1,
+        "U_inlet": 0.01,
+        "nu": 1e-06,
+        "Re": 2.0000000000000004
+      },
+      "data_file": "laminar_L0.500_Db0.200_Dt0.100_U0.010_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.100_Dt0.073_U0.001_nu5.0e-06",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.1,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.001,
+        "nu": 5e-06,
+        "Re": 0.02
+      },
+      "data_file": "laminar_L2.000_Db0.100_Dt0.073_U0.001_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.200_Dt0.073_U0.001_nu1.0e-05",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.2,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.001,
+        "nu": 1e-05,
+        "Re": 0.02
+      },
+      "data_file": "laminar_L0.500_Db0.200_Dt0.073_U0.001_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.300_Dt0.073_U0.100_nu5.0e-06",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.1,
+        "nu": 5e-06,
+        "Re": 6.0
+      },
+      "data_file": "laminar_L1.500_Db0.300_Dt0.073_U0.100_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.400_Dt0.100_U0.010_nu1.0e-05",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.4,
+        "D_tip": 0.1,
+        "U_inlet": 0.01,
+        "nu": 1e-05,
+        "Re": 0.4
+      },
+      "data_file": "laminar_L1.000_Db0.400_Dt0.100_U0.010_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.200_Dt0.047_U0.001_nu1.0e-06",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.2,
+        "D_tip": 0.04666666666666667,
+        "U_inlet": 0.001,
+        "nu": 1e-06,
+        "Re": 0.20000000000000004
+      },
+      "data_file": "laminar_L1.000_Db0.200_Dt0.047_U0.001_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.300_Dt0.073_U0.100_nu2.0e-05",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.1,
+        "nu": 2e-05,
+        "Re": 1.5
+      },
+      "data_file": "laminar_L1.000_Db0.300_Dt0.073_U0.100_nu2.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.300_Dt0.020_U0.100_nu1.0e-06",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.02,
+        "U_inlet": 0.1,
+        "nu": 1e-06,
+        "Re": 30.000000000000007
+      },
+      "data_file": "laminar_L1.000_Db0.300_Dt0.020_U0.100_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.400_Dt0.073_U0.100_nu1.0e-06",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.4,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.1,
+        "nu": 1e-06,
+        "Re": 40.00000000000001
+      },
+      "data_file": "laminar_L1.500_Db0.400_Dt0.073_U0.100_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.200_Dt0.100_U0.050_nu1.0e-05",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.2,
+        "D_tip": 0.1,
+        "U_inlet": 0.05,
+        "nu": 1e-05,
+        "Re": 1.0
+      },
+      "data_file": "laminar_L2.000_Db0.200_Dt0.100_U0.050_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.300_Dt0.073_U0.001_nu5.0e-06",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.001,
+        "nu": 5e-06,
+        "Re": 0.060000000000000005
+      },
+      "data_file": "laminar_L1.000_Db0.300_Dt0.073_U0.001_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.200_Dt0.047_U0.100_nu1.0e-06",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.2,
+        "D_tip": 0.04666666666666667,
+        "U_inlet": 0.1,
+        "nu": 1e-06,
+        "Re": 20.000000000000004
+      },
+      "data_file": "laminar_L1.500_Db0.200_Dt0.047_U0.100_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.100_Dt0.100_U0.050_nu5.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.1,
+        "D_tip": 0.1,
+        "U_inlet": 0.05,
+        "nu": 5e-06,
+        "Re": 1.0
+      },
+      "data_file": "laminar_L0.500_Db0.100_Dt0.100_U0.050_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.200_Dt0.047_U0.001_nu5.0e-06",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.2,
+        "D_tip": 0.04666666666666667,
+        "U_inlet": 0.001,
+        "nu": 5e-06,
+        "Re": 0.04
+      },
+      "data_file": "laminar_L1.000_Db0.200_Dt0.047_U0.001_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.100_Dt0.100_U0.100_nu1.0e-05",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.1,
+        "D_tip": 0.1,
+        "U_inlet": 0.1,
+        "nu": 1e-05,
+        "Re": 1.0
+      },
+      "data_file": "laminar_L0.500_Db0.100_Dt0.100_U0.100_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.100_Dt0.100_U0.010_nu1.0e-05",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.1,
+        "D_tip": 0.1,
+        "U_inlet": 0.01,
+        "nu": 1e-05,
+        "Re": 0.1
+      },
+      "data_file": "laminar_L2.000_Db0.100_Dt0.100_U0.010_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.300_Dt0.073_U0.100_nu1.0e-06",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.1,
+        "nu": 1e-06,
+        "Re": 30.000000000000007
+      },
+      "data_file": "laminar_L1.500_Db0.300_Dt0.073_U0.100_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.400_Dt0.020_U0.001_nu1.0e-06",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.4,
+        "D_tip": 0.02,
+        "U_inlet": 0.001,
+        "nu": 1e-06,
+        "Re": 0.4000000000000001
+      },
+      "data_file": "laminar_L1.500_Db0.400_Dt0.020_U0.001_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.200_Dt0.100_U0.010_nu5.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.2,
+        "D_tip": 0.1,
+        "U_inlet": 0.01,
+        "nu": 5e-06,
+        "Re": 0.4
+      },
+      "data_file": "laminar_L0.500_Db0.200_Dt0.100_U0.010_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.100_Dt0.073_U0.001_nu1.0e-06",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.1,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.001,
+        "nu": 1e-06,
+        "Re": 0.10000000000000002
+      },
+      "data_file": "laminar_L2.000_Db0.100_Dt0.073_U0.001_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.400_Dt0.073_U0.001_nu5.0e-06",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.4,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.001,
+        "nu": 5e-06,
+        "Re": 0.08
+      },
+      "data_file": "laminar_L1.000_Db0.400_Dt0.073_U0.001_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.200_Dt0.100_U0.100_nu5.0e-06",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.2,
+        "D_tip": 0.1,
+        "U_inlet": 0.1,
+        "nu": 5e-06,
+        "Re": 4.0
+      },
+      "data_file": "laminar_L2.000_Db0.200_Dt0.100_U0.100_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.100_Dt0.100_U0.050_nu1.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.1,
+        "D_tip": 0.1,
+        "U_inlet": 0.05,
+        "nu": 1e-06,
+        "Re": 5.000000000000001
+      },
+      "data_file": "laminar_L0.500_Db0.100_Dt0.100_U0.050_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.300_Dt0.073_U0.001_nu1.0e-06",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.001,
+        "nu": 1e-06,
+        "Re": 0.30000000000000004
+      },
+      "data_file": "laminar_L1.000_Db0.300_Dt0.073_U0.001_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.300_Dt0.073_U0.050_nu1.0e-05",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.05,
+        "nu": 1e-05,
+        "Re": 1.5
+      },
+      "data_file": "laminar_L1.500_Db0.300_Dt0.073_U0.050_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.300_Dt0.100_U0.010_nu1.0e-05",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.1,
+        "U_inlet": 0.01,
+        "nu": 1e-05,
+        "Re": 0.30000000000000004
+      },
+      "data_file": "laminar_L1.000_Db0.300_Dt0.100_U0.010_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.400_Dt0.020_U0.100_nu1.0e-06",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.4,
+        "D_tip": 0.02,
+        "U_inlet": 0.1,
+        "nu": 1e-06,
+        "Re": 40.00000000000001
+      },
+      "data_file": "laminar_L1.000_Db0.400_Dt0.020_U0.100_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.400_Dt0.073_U0.100_nu5.0e-06",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.4,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.1,
+        "nu": 5e-06,
+        "Re": 8.0
+      },
+      "data_file": "laminar_L1.500_Db0.400_Dt0.073_U0.100_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.200_Dt0.100_U0.050_nu1.0e-05",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.2,
+        "D_tip": 0.1,
+        "U_inlet": 0.05,
+        "nu": 1e-05,
+        "Re": 1.0
+      },
+      "data_file": "laminar_L1.500_Db0.200_Dt0.100_U0.050_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.400_Dt0.073_U0.100_nu1.0e-06",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.4,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.1,
+        "nu": 1e-06,
+        "Re": 40.00000000000001
+      },
+      "data_file": "laminar_L2.000_Db0.400_Dt0.073_U0.100_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.200_Dt0.100_U0.001_nu1.0e-06",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.2,
+        "D_tip": 0.1,
+        "U_inlet": 0.001,
+        "nu": 1e-06,
+        "Re": 0.20000000000000004
+      },
+      "data_file": "laminar_L1.000_Db0.200_Dt0.100_U0.001_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.400_Dt0.073_U0.010_nu1.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.4,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.01,
+        "nu": 1e-06,
+        "Re": 4.000000000000001
+      },
+      "data_file": "laminar_L0.500_Db0.400_Dt0.073_U0.010_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.100_Dt0.073_U0.100_nu5.0e-06",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.1,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.1,
+        "nu": 5e-06,
+        "Re": 2.0
+      },
+      "data_file": "laminar_L1.000_Db0.100_Dt0.073_U0.100_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.200_Dt0.047_U0.010_nu1.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.2,
+        "D_tip": 0.04666666666666667,
+        "U_inlet": 0.01,
+        "nu": 1e-06,
+        "Re": 2.0000000000000004
+      },
+      "data_file": "laminar_L0.500_Db0.200_Dt0.047_U0.010_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.400_Dt0.100_U0.001_nu1.0e-05",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.4,
+        "D_tip": 0.1,
+        "U_inlet": 0.001,
+        "nu": 1e-05,
+        "Re": 0.04
+      },
+      "data_file": "laminar_L0.500_Db0.400_Dt0.100_U0.001_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.200_Dt0.047_U0.100_nu1.0e-06",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.2,
+        "D_tip": 0.04666666666666667,
+        "U_inlet": 0.1,
+        "nu": 1e-06,
+        "Re": 20.000000000000004
+      },
+      "data_file": "laminar_L2.000_Db0.200_Dt0.047_U0.100_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.200_Dt0.073_U0.010_nu1.0e-05",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.2,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.01,
+        "nu": 1e-05,
+        "Re": 0.2
+      },
+      "data_file": "laminar_L1.000_Db0.200_Dt0.073_U0.010_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.400_Dt0.073_U0.050_nu1.0e-05",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.4,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.05,
+        "nu": 1e-05,
+        "Re": 2.0
+      },
+      "data_file": "laminar_L2.000_Db0.400_Dt0.073_U0.050_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.100_Dt0.047_U0.050_nu5.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.1,
+        "D_tip": 0.04666666666666667,
+        "U_inlet": 0.05,
+        "nu": 5e-06,
+        "Re": 1.0
+      },
+      "data_file": "laminar_L0.500_Db0.100_Dt0.047_U0.050_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.200_Dt0.100_U0.100_nu1.0e-06",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.2,
+        "D_tip": 0.1,
+        "U_inlet": 0.1,
+        "nu": 1e-06,
+        "Re": 20.000000000000004
+      },
+      "data_file": "laminar_L1.500_Db0.200_Dt0.100_U0.100_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.100_Dt0.073_U0.001_nu5.0e-06",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.1,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.001,
+        "nu": 5e-06,
+        "Re": 0.02
+      },
+      "data_file": "laminar_L1.500_Db0.100_Dt0.073_U0.001_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.300_Dt0.100_U0.050_nu2.0e-05",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.1,
+        "U_inlet": 0.05,
+        "nu": 2e-05,
+        "Re": 0.75
+      },
+      "data_file": "laminar_L0.500_Db0.300_Dt0.100_U0.050_nu2.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.300_Dt0.073_U0.100_nu5.0e-06",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.1,
+        "nu": 5e-06,
+        "Re": 6.0
+      },
+      "data_file": "laminar_L2.000_Db0.300_Dt0.073_U0.100_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.300_Dt0.073_U0.010_nu5.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.01,
+        "nu": 5e-06,
+        "Re": 0.6000000000000001
+      },
+      "data_file": "laminar_L0.500_Db0.300_Dt0.073_U0.010_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.200_Dt0.073_U0.050_nu1.0e-06",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.2,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.05,
+        "nu": 1e-06,
+        "Re": 10.000000000000002
+      },
+      "data_file": "laminar_L1.000_Db0.200_Dt0.073_U0.050_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.300_Dt0.073_U0.100_nu5.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.1,
+        "nu": 5e-06,
+        "Re": 6.0
+      },
+      "data_file": "laminar_L0.500_Db0.300_Dt0.073_U0.100_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.200_Dt0.073_U0.001_nu1.0e-05",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.2,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.001,
+        "nu": 1e-05,
+        "Re": 0.02
+      },
+      "data_file": "laminar_L1.500_Db0.200_Dt0.073_U0.001_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.300_Dt0.073_U0.010_nu5.0e-06",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.01,
+        "nu": 5e-06,
+        "Re": 0.6000000000000001
+      },
+      "data_file": "laminar_L2.000_Db0.300_Dt0.073_U0.010_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.400_Dt0.073_U0.050_nu1.0e-05",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.4,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.05,
+        "nu": 1e-05,
+        "Re": 2.0
+      },
+      "data_file": "laminar_L0.500_Db0.400_Dt0.073_U0.050_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.400_Dt0.047_U0.050_nu1.0e-06",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.4,
+        "D_tip": 0.04666666666666667,
+        "U_inlet": 0.05,
+        "nu": 1e-06,
+        "Re": 20.000000000000004
+      },
+      "data_file": "laminar_L1.000_Db0.400_Dt0.047_U0.050_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.300_Dt0.100_U0.050_nu2.0e-05",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.1,
+        "U_inlet": 0.05,
+        "nu": 2e-05,
+        "Re": 0.75
+      },
+      "data_file": "laminar_L2.000_Db0.300_Dt0.100_U0.050_nu2.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.200_Dt0.100_U0.010_nu1.0e-06",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.2,
+        "D_tip": 0.1,
+        "U_inlet": 0.01,
+        "nu": 1e-06,
+        "Re": 2.0000000000000004
+      },
+      "data_file": "laminar_L1.500_Db0.200_Dt0.100_U0.010_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.200_Dt0.073_U0.100_nu1.0e-05",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.2,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.1,
+        "nu": 1e-05,
+        "Re": 2.0
+      },
+      "data_file": "laminar_L1.000_Db0.200_Dt0.073_U0.100_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.400_Dt0.100_U0.001_nu1.0e-05",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.4,
+        "D_tip": 0.1,
+        "U_inlet": 0.001,
+        "nu": 1e-05,
+        "Re": 0.04
+      },
+      "data_file": "laminar_L2.000_Db0.400_Dt0.100_U0.001_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.200_Dt0.047_U0.010_nu1.0e-06",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.2,
+        "D_tip": 0.04666666666666667,
+        "U_inlet": 0.01,
+        "nu": 1e-06,
+        "Re": 2.0000000000000004
+      },
+      "data_file": "laminar_L2.000_Db0.200_Dt0.047_U0.010_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.100_Dt0.100_U0.050_nu5.0e-06",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.1,
+        "D_tip": 0.1,
+        "U_inlet": 0.05,
+        "nu": 5e-06,
+        "Re": 1.0
+      },
+      "data_file": "laminar_L1.500_Db0.100_Dt0.100_U0.050_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.200_Dt0.047_U0.100_nu1.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.2,
+        "D_tip": 0.04666666666666667,
+        "U_inlet": 0.1,
+        "nu": 1e-06,
+        "Re": 20.000000000000004
+      },
+      "data_file": "laminar_L0.500_Db0.200_Dt0.047_U0.100_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.100_Dt0.073_U0.010_nu5.0e-06",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.1,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.01,
+        "nu": 5e-06,
+        "Re": 0.2
+      },
+      "data_file": "laminar_L1.000_Db0.100_Dt0.073_U0.010_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.400_Dt0.073_U0.100_nu1.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.4,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.1,
+        "nu": 1e-06,
+        "Re": 40.00000000000001
+      },
+      "data_file": "laminar_L0.500_Db0.400_Dt0.073_U0.100_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.400_Dt0.073_U0.010_nu1.0e-06",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.4,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.01,
+        "nu": 1e-06,
+        "Re": 4.000000000000001
+      },
+      "data_file": "laminar_L2.000_Db0.400_Dt0.073_U0.010_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.400_Dt0.073_U0.010_nu5.0e-06",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.4,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.01,
+        "nu": 5e-06,
+        "Re": 0.8
+      },
+      "data_file": "laminar_L1.500_Db0.400_Dt0.073_U0.010_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.200_Dt0.100_U0.001_nu2.0e-05",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.2,
+        "D_tip": 0.1,
+        "U_inlet": 0.001,
+        "nu": 2e-05,
+        "Re": 0.01
+      },
+      "data_file": "laminar_L0.500_Db0.200_Dt0.100_U0.001_nu2.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.400_Dt0.020_U0.010_nu1.0e-06",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.4,
+        "D_tip": 0.02,
+        "U_inlet": 0.01,
+        "nu": 1e-06,
+        "Re": 4.000000000000001
+      },
+      "data_file": "laminar_L1.000_Db0.400_Dt0.020_U0.010_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.300_Dt0.100_U0.100_nu1.0e-05",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.1,
+        "U_inlet": 0.1,
+        "nu": 1e-05,
+        "Re": 3.0
+      },
+      "data_file": "laminar_L1.000_Db0.300_Dt0.100_U0.100_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.100_Dt0.100_U0.050_nu1.0e-06",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.1,
+        "D_tip": 0.1,
+        "U_inlet": 0.05,
+        "nu": 1e-06,
+        "Re": 5.000000000000001
+      },
+      "data_file": "laminar_L2.000_Db0.100_Dt0.100_U0.050_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.400_Dt0.100_U0.050_nu2.0e-05",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.4,
+        "D_tip": 0.1,
+        "U_inlet": 0.05,
+        "nu": 2e-05,
+        "Re": 1.0
+      },
+      "data_file": "laminar_L1.500_Db0.400_Dt0.100_U0.050_nu2.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.400_Dt0.100_U0.050_nu5.0e-06",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.4,
+        "D_tip": 0.1,
+        "U_inlet": 0.05,
+        "nu": 5e-06,
+        "Re": 4.0
+      },
+      "data_file": "laminar_L1.000_Db0.400_Dt0.100_U0.050_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.200_Dt0.100_U0.010_nu5.0e-06",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.2,
+        "D_tip": 0.1,
+        "U_inlet": 0.01,
+        "nu": 5e-06,
+        "Re": 0.4
+      },
+      "data_file": "laminar_L2.000_Db0.200_Dt0.100_U0.010_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.100_Dt0.073_U0.001_nu1.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.1,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.001,
+        "nu": 1e-06,
+        "Re": 0.10000000000000002
+      },
+      "data_file": "laminar_L0.500_Db0.100_Dt0.073_U0.001_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.200_Dt0.100_U0.100_nu5.0e-06",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.2,
+        "D_tip": 0.1,
+        "U_inlet": 0.1,
+        "nu": 5e-06,
+        "Re": 4.0
+      },
+      "data_file": "laminar_L0.500_Db0.200_Dt0.100_U0.100_nu5.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.100_Dt0.047_U0.050_nu1.0e-06",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.1,
+        "D_tip": 0.04666666666666667,
+        "U_inlet": 0.05,
+        "nu": 1e-06,
+        "Re": 5.000000000000001
+      },
+      "data_file": "laminar_L1.500_Db0.100_Dt0.047_U0.050_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.300_Dt0.100_U0.001_nu1.0e-05",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.1,
+        "U_inlet": 0.001,
+        "nu": 1e-05,
+        "Re": 0.030000000000000002
+      },
+      "data_file": "laminar_L1.500_Db0.300_Dt0.100_U0.001_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.000_Db0.300_Dt0.100_U0.050_nu1.0e-06",
+      "parameters": {
+        "L": 1.0,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.1,
+        "U_inlet": 0.05,
+        "nu": 1e-06,
+        "Re": 15.000000000000004
+      },
+      "data_file": "laminar_L1.000_Db0.300_Dt0.100_U0.050_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L2.000_Db0.100_Dt0.100_U0.100_nu1.0e-05",
+      "parameters": {
+        "L": 2.0,
+        "D_base": 0.1,
+        "D_tip": 0.1,
+        "U_inlet": 0.1,
+        "nu": 1e-05,
+        "Re": 1.0
+      },
+      "data_file": "laminar_L2.000_Db0.100_Dt0.100_U0.100_nu1.0e-05_data.npz"
+    },
+    {
+      "case_name": "laminar_L1.500_Db0.300_Dt0.073_U0.010_nu1.0e-06",
+      "parameters": {
+        "L": 1.5,
+        "D_base": 0.30000000000000004,
+        "D_tip": 0.07333333333333333,
+        "U_inlet": 0.01,
+        "nu": 1e-06,
+        "Re": 3.0000000000000004
+      },
+      "data_file": "laminar_L1.500_Db0.300_Dt0.073_U0.010_nu1.0e-06_data.npz"
+    },
+    {
+      "case_name": "laminar_L0.500_Db0.100_Dt0.100_U0.010_nu1.0e-05",
+      "parameters": {
+        "L": 0.5,
+        "D_base": 0.1,
+        "D_tip": 0.1,
+        "U_inlet": 0.01,
+        "nu": 1e-05,
+        "Re": 0.1
+      },
+      "data_file": "laminar_L0.500_Db0.100_Dt0.100_U0.010_nu1.0e-05_data.npz"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+[
+  {
+    "requirement_id": 1,
+    "optimal_geometry": {
+      "length_mm": 0.5187049791176702,
+      "base_diameter_mm": 0.11151684329752018,
+      "tip_diameter_mm": 0.07737471419600299
+    },
+    "performance": {
+      "flow_efficiency": 26.36512114547516,
+      "pressure_drop_pa": 0.020051052801412866,
+      "mean_velocity_ms": 0.1700169246985718
+    },
+    "files": {
+      "cad_file": "batch_optimization/design_1.scad",
+      "manufacturing_report": "manufacturing_report_L0.5_Db0.11_Dt0.08.txt"
+    }
+  },
+  {
+    "requirement_id": 2,
+    "optimal_geometry": {
+      "length_mm": 0.518651688412756,
+      "base_diameter_mm": 0.1116891499110327,
+      "tip_diameter_mm": 0.07733847651646016
+    },
+    "performance": {
+      "flow_efficiency": 26.36512114547516,
+      "pressure_drop_pa": 0.0200279823945806,
+      "mean_velocity_ms": 0.16999474840031403
+    },
+    "files": {
+      "cad_file": "batch_optimization/design_2.scad",
+      "manufacturing_report": "manufacturing_report_L0.5_Db0.11_Dt0.08.txt"
+    }
+  },
+  {
+    "requirement_id": 3,
+    "optimal_geometry": {
+      "length_mm": 0.5,
+      "base_diameter_mm": 0.1,
+      "tip_diameter_mm": 0.02
+    },
+    "performance": {
+      "flow_efficiency": 26.36512114547516,
+      "pressure_drop_pa": 0.02110205590724945,
+      "mean_velocity_ms": 0.16216558545827867
+    },
+    "files": {
+      "cad_file": "batch_optimization/design_3.scad",
+      "manufacturing_report": "manufacturing_report_L0.5_Db0.10_Dt0.02.txt"
+    }
+  },
+  {
+    "requirement_id": 4,
+    "optimal_geometry": {
+      "length_mm": 0.5187017816753754,
+      "base_diameter_mm": 0.1115285672526664,
+      "tip_diameter_mm": 0.07737471419600299
+    },
+    "performance": {
+      "flow_efficiency": 26.36512114547516,
+      "pressure_drop_pa": 0.02004949238506404,
+      "mean_velocity_ms": 0.17001576510676492
+    },
+    "files": {
+      "cad_file": "batch_optimization/design_4.scad",
+      "manufacturing_report": "manufacturing_report_L0.5_Db0.11_Dt0.08.txt"
+    }
+  }
+]

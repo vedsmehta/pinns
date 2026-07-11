@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+
+# Large data files (host on Zenodo or Google Drive)
+data.zip
+modified_2.zip
+configs.zip
+data/
+
+# CFD simulation outputs (1.7GB — too large for git)
+microneedle_cfd/results/
+microneedle_cfd/sweep.log
+microneedle_cfd/dataset_analysis.png
+microneedle_cfd/dataset_catalog.csv
+
+# Training artifacts
+lightning_logs/
+archive/
+out/
+examples/navier_stokes/outputs/
+
+# Generated analysis outputs
+*.csv
+*.eps
+sensitivity_analysis_*.png
+interaction_analysis.png
+optimization_demo_results.png
+parameter_sweep_analysis.png
+uncertainty_distributions.png
+global_sensitivity_scatter.png
+manufacturing_report_*.txt
+
+# macOS
+.DS_Store

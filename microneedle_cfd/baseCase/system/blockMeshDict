@@ -1,0 +1,97 @@
+/*--------------------------------*- C++ -*----------------------------------*\\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  2412                                  |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\\*---------------------------------------------------------------------------*/
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    arch        "LSB;label=32;scalar=64";
+    class       dictionary;
+    location    "system";
+    object      blockMeshDict;
+}
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+
+convertToMeters 0.001;  // units: millimetres -> metres
+
+// -----------------------------------------------------------------------------
+// 2-D tapered microneedle cross-section with   |<-- L -->|
+// variable length (L), base diameter (D_base) and tip diameter (D_tip).
+// Placeholders $L, $D_base, $D_tip are substituted by run_param_sweep.py.
+// 
+// Geometry: inlet (x=0) has diameter D_base, outlet (x=L) has diameter D_tip
+//           creating a linearly tapered channel from base to tip
+// -----------------------------------------------------------------------------
+
+vertices
+(
+    // Bottom face (z=0) - using half-diameters for radius
+    (0 0 0)                        // 0: inlet bottom center
+    ($L 0 0)                       // 1: outlet bottom center  
+    ($L $D_tip_half 0)             // 2: outlet top
+    (0 $D_base_half 0)             // 3: inlet top
+    
+    // Top face (z=0.1) - same coordinates but offset in z
+    (0 0 0.1)                      // 4: inlet bottom center
+    ($L 0 0.1)                     // 5: outlet bottom center
+    ($L $D_tip_half 0.1)           // 6: outlet top
+    (0 $D_base_half 0.1)           // 7: inlet top
+);
+
+blocks
+(
+    hex (0 1 2 3 4 5 6 7) (40 10 1) simpleGrading (1 1 1)
+);
+
+edges
+(
+    // Straight tapered edges (linear interpolation automatically creates the taper)
+);
+
+boundary
+(
+    inlet
+    {
+        type patch;
+        faces
+        (
+            (0 4 7 3)  // inlet face at x=0
+        );
+    }
+    outlet
+    {
+        type patch;
+        faces
+        (
+            (1 2 6 5)  // outlet face at x=L
+        );
+    }
+    walls
+    {
+        type wall;
+        faces
+        (
+            (0 1 5 4)  // bottom wall (centerline/symmetry)
+            (3 7 6 2)  // top wall (tapered surface)
+        );
+    }
+    frontAndBack
+    {
+        type empty;
+        faces
+        (
+            (0 3 2 1)  // front face (z=0)
+            (4 5 6 7)  // back face (z=0.1)
+        );
+    }
+);
+
+mergePatchPairs
+(
+);
+
+// ************************************************************************* // 
